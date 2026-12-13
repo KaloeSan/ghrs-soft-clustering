@@ -26,7 +26,7 @@ otherwise. Scripts: `scripts/run_phase1.py`, `scripts/leakage_simulator.py`,
 |                            6–7 Algorithm 1 | not released                                     | matches an independent plain-Python version bit for bit |
 
 Faithful strict result, 5 seeds × 5 folds: **RMSE 1.0761 ± 0.0014**, MAE 0.849,
-P 0.664, R 0.724. Baselines on the same folds: global mean 1.126, item mean 1.025.
+P 0.664, R 0.723. Baselines on the same folds: global mean 1.126, item mean 1.025.
 
 ## 2. Flaws we found in our own Phase-1 implementation
 

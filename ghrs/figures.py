@@ -19,10 +19,11 @@ Polish and numbers use a decimal comma; :func:`plot_fuzziness` also has an Engli
 version (``lang="en"``). Figure 3 is not on the slides and keeps English labels. The Phase 1 reproduction is called "Baseline (AE + K-Means)" in every figure,
 and bars carry only their RMSE value.
 
-Sizes and fonts follow the Springer LNCS format: every figure fits the 12.2 cm text
-width, text is set in a serif face at 7-8 pt so that it matches the body text when
-the figure is included at its natural size, and PNGs are written at 600 dpi, the
-resolution Springer asks for line art. Colours come from the Okabe-Ito palette,
+Sizes and fonts follow the Springer LNCS format: every figure is drawn at the 12.2 cm
+text width with serif text at 7.5-9 pt. The paper (paper/artykul.tex) includes the
+figures at 0.7 of the text width, where this text still prints at about 5-6 pt, and
+the slides at a similar size. PNGs are written at 600 dpi, the resolution Springer
+asks for line art. Colours come from the Okabe-Ito palette,
 which stays distinguishable for colour-blind readers and in greyscale print, and
 every line also has its own marker.
 
@@ -38,7 +39,7 @@ import matplotlib
 import numpy as np
 import pandas as pd
 from matplotlib.figure import Figure
-from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
+from matplotlib.ticker import FixedLocator, FuncFormatter, MultipleLocator, NullLocator
 
 from .data import load_ratings
 from .paths import FIGS, OUTPUTS
@@ -68,17 +69,17 @@ FIG1_LABELS = {
     "AE + GMM": "AE + GMM",
     SYN_FCM: "AE + FCM",
     SYN_SVDPP: "SVD++\nz cechami\nGHRS",
-    SYN_STACK: "SVD++\nz rezyduami\nVAE + FCM + TF-IDF",
+    SYN_STACK: "SVD++ + rezydua\nVAE + FCM\n+ TF-IDF",
 }
 SYNTHESIS_PROTOCOLS = {
-    "random_5fold": "Losowy 5-fold CV (u1-u5)",
+    "random_5fold": "Podział losowy (u1-u5)",
     "temporal_user": "Podział temporalny\n(ostatnie 20% ocen użytkownika)",
 }
 
 FIGS_DIR = FIGS
 
 TEXT_WIDTH_IN = 12.2 / 2.54
-FIGSIZE = (TEXT_WIDTH_IN, 2.6)
+FIGSIZE = (TEXT_WIDTH_IN, 2.0)   # a low profile, so the paper can print them close to full width
 
 COLORS = {
     BASELINE: "#595959",
@@ -91,6 +92,7 @@ COLORS = {
     SYN_STACK: "#D55E00",
 }
 MARKERS = {BASELINE: "o", "AE + GMM": "s", "AE + FCM": "^"}
+ANNOTATION_SIZE = 7.5   # value labels above bars and notes inside the axes
 MEMBERSHIP_COLOR = "#CC79A7"
 REFERENCE_COLOR = "#7F7F7F"
 
@@ -98,11 +100,11 @@ STYLE = {
     "font.family": "serif",
     "font.serif": ["Times New Roman", "Times", "Nimbus Roman", "STIXGeneral", "DejaVu Serif"],
     "mathtext.fontset": "stix",
-    "font.size": 8,
-    "axes.labelsize": 8,
-    "xtick.labelsize": 7,
-    "ytick.labelsize": 7,
-    "legend.fontsize": 7,
+    "font.size": 9,
+    "axes.labelsize": 9,
+    "xtick.labelsize": 8,
+    "ytick.labelsize": 8,
+    "legend.fontsize": 8,
     "axes.linewidth": 0.6,
     "axes.spines.top": False,
     "axes.spines.right": False,
@@ -188,7 +190,7 @@ def plot_fuzziness(fuzziness: pd.DataFrame, comparison: pd.DataFrame, k: int = 8
     uniform = 1.0 / k
     right.axhline(uniform, color=MEMBERSHIP_COLOR, linestyle=":", linewidth=0.8, alpha=0.8)
     right.annotate(f"{text['uniform']}: $1/K$ = {num(uniform)}", (m[-1], uniform), xytext=(-2, 2),
-                   textcoords="offset points", ha="right", va="bottom", fontsize=6.5, color=MEMBERSHIP_COLOR)
+                   textcoords="offset points", ha="right", va="bottom", fontsize=ANNOTATION_SIZE, color=MEMBERSHIP_COLOR)
 
     # Headroom above the highest reference line, and the legend outside the axes: both
     # curves start near the top left and the reference lines span the full width.
@@ -196,9 +198,10 @@ def plot_fuzziness(fuzziness: pd.DataFrame, comparison: pd.DataFrame, k: int = 8
     ax.set_ylim(low, high + 0.08 * (high - low))
     if m.min() <= default_m <= m.max():
         ax.axvline(default_m, color=REFERENCE_COLOR, linestyle="--", linewidth=0.7, alpha=0.7, zorder=1)
-        ax.annotate(f"{text['default']}: $m$ = {num(default_m)}", (default_m, 1.0),
-                    xycoords=("data", "axes fraction"), xytext=(3, -3), textcoords="offset points",
-                    ha="left", va="top", fontsize=6.5, color=REFERENCE_COLOR)
+        # Below the baseline line and above the membership curve, which both cross m = 2.
+        ax.annotate(f"{text['default']}: $m$ = {num(default_m)}", (default_m, 0.78),
+                    xycoords=("data", "axes fraction"), xytext=(3, 0), textcoords="offset points",
+                    ha="left", va="center", fontsize=ANNOTATION_SIZE, color=REFERENCE_COLOR)
     if lang == "pl":
         ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _pl(v, 2)))
         right.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _pl(v, 1)))
@@ -286,7 +289,7 @@ def plot_rmse_comparison(accuracy: pd.DataFrame, phase2: pd.DataFrame | None = N
     ax.errorbar(x, rmse, yerr=sd, fmt="none", ecolor="black", elinewidth=0.6, capsize=2.5, capthick=0.6, zorder=3)
     for xi, value, err in zip(x, rmse, sd, strict=True):
         ax.annotate(_pl(value, 4), (xi, value + err), xytext=(0, 2), textcoords="offset points",
-                    ha="center", va="bottom", fontsize=6.5)
+                    ha="center", va="bottom", fontsize=ANNOTATION_SIZE)
 
     ax.set_ylim(0.85, float(rmse.max()) + 0.03)
     ax.set_xticks(x, [FIG1_LABELS[v] for v in order])
@@ -321,15 +324,16 @@ def plot_temporal_robustness(accuracy: dict[str, pd.DataFrame]) -> Figure:
                     zorder=3)
         for p, value, err in zip(pos, rmse, sd, strict=True):
             ax.annotate(_pl(value, 3), (p, value + err), xytext=(0, 2), textcoords="offset points",
-                        ha="center", va="bottom", fontsize=6.5)
+                        ha="center", va="bottom", fontsize=ANNOTATION_SIZE)
 
     ax.set_ylim(0.85, 1.16)
+    ax.yaxis.set_major_locator(MultipleLocator(0.05))
     ax.set_xticks(x, [SYNTHESIS_PROTOCOLS[p] for p in protocols])
     ax.tick_params(axis="x", length=0)
     ax.grid(False, axis="x")
     ax.set_ylabel("RMSE")
     _polish_y_axis(ax)
-    fig.legend(loc="outside upper center", ncols=3)
+    fig.legend(loc="outside upper center", ncols=2)
     return fig
 
 
@@ -349,14 +353,14 @@ def plot_dataset_exploration(ratings: pd.DataFrame) -> Figure:
              linewidth=0.5, zorder=2)
     for value, pct in zip(share.index, 100 * share.to_numpy(), strict=True):
         left.annotate(f"{_pl(pct, 1)}%", (value, pct), xytext=(0, 2), textcoords="offset points",
-                      ha="center", va="bottom", fontsize=6.5)
+                      ha="center", va="bottom", fontsize=ANNOTATION_SIZE)
     left.set_xticks(share.index)
     left.set_ylim(0, 100 * share.max() * 1.18)
     left.tick_params(axis="x", length=0)
     left.grid(False, axis="x")
     left.set_xlabel("Ocena")
     left.set_ylabel("Udział ocen [%]")
-    left.set_title("Rozkład ocen", fontsize=8)
+    left.set_title("Rozkład ocen", fontsize=9)
 
     n_users, n_items = ratings["UID"].nunique(), ratings["MID"].nunique()
     for key, color, marker, label in (("UID", "#D55E00", "o", "użytkownicy"), ("MID", "#009E73", "s", "filmy")):
@@ -368,12 +372,11 @@ def plot_dataset_exploration(ratings: pd.DataFrame) -> Figure:
     right.set_yscale("log")
     right.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
     right.set_xlim(0, 100)
-    right.set_xlabel("Użytkownicy lub filmy, posortowane malejąco [%]")
+    right.set_xlabel("Użytkownicy lub filmy, malejąco [%]")
     right.set_ylabel("Liczba ocen (skala log.)")
-    right.set_title("Aktywność: długi ogon", fontsize=8)
     density = len(ratings) / (n_users * n_items)
-    right.legend(loc="upper right", title=f"Wypełnienie macierzy: {_pl(100 * density, 1)}%",
-                 title_fontsize=7)
+    right.set_title(f"Długi ogon (wypełnienie macierzy {_pl(100 * density, 1)}%)", fontsize=9)
+    right.legend(loc="lower left")
     return fig
 
 

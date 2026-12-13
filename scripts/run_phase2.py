@@ -115,7 +115,12 @@ def reference_runs(ex: Experiment, folds, seed: int, protocol: Protocol | None =
 
 
 def test_table(runs: pd.DataFrame, groups: dict[str, str], ratio: float) -> pd.DataFrame:
-    """Paired per-fold comparisons of every non-reference variant with the baseline and with K = 1."""
+    """Paired per-fold comparisons of every non-reference variant with the baseline and with K = 1.
+
+    The K = 1 reference itself is compared with the baseline in a last row, as a separate
+    single test: it is not one of the variants, so it does not change their Holm-adjusted
+    p-values.
+    """
     per_fold = runs.groupby(["variant", "fold"])["rmse"].mean().unstack("variant")
     names = [n for n, g in groups.items() if g in ("phase 2", "control")]
     rows, p_base, p_k1 = [], {}, {}
@@ -131,6 +136,12 @@ def test_table(runs: pd.DataFrame, groups: dict[str, str], ratio: float) -> pd.D
     adj_base, adj_k1 = holm(p_base), holm(p_k1)
     for r in rows:
         r["p_vs_baseline"], r["p_vs_K1"] = adj_base[r["variant"]], adj_k1[r["variant"]]
+    if K1 in per_fold.columns:
+        d = (per_fold[K1] - per_fold[BASELINE]).to_numpy()
+        rows.append({"variant": K1, "group": "reference", "delta_vs_baseline": d.mean(),
+                     "p_vs_baseline": corrected_ttest(d, ratio),
+                     "folds_better_vs_baseline": f"{(d < 0).sum()}/{len(d)}",
+                     "delta_vs_K1": float("nan"), "p_vs_K1": float("nan"), "folds_better_vs_K1": ""})
     cols = ["variant", "group", "delta_vs_baseline", "p_vs_baseline", "folds_better_vs_baseline",
             "delta_vs_K1", "p_vs_K1", "folds_better_vs_K1"]
     return pd.DataFrame(rows)[cols]
@@ -326,8 +337,10 @@ def build_report(results: dict[str, pd.DataFrame], settings: dict, groups: dict[
         markdown_table(acc), "",
         "## Paired tests", "",
         "Per-fold differences in RMSE (negative = better). p: corrected resampled t-test "
-        f"(Nadeau & Bengio 2003, test/train ratio {ratio:.2f}), Holm-adjusted over the {len(tests)} "
-        f"Phase 2 variants and controls. With {len(folds)} folds the p-values are approximate.", "",
+        f"(Nadeau & Bengio 2003, test/train ratio {ratio:.2f}), Holm-adjusted over the "
+        f"{int((tests['group'] != 'reference').sum())} Phase 2 variants and controls; the K = 1 "
+        f"reference is compared with the baseline as a separate single test. With {len(folds)} folds "
+        "the p-values are approximate.", "",
         markdown_table(tests), "",
         "## Summary", "",
         *summary_lines(acc, tests, len(folds)), "",

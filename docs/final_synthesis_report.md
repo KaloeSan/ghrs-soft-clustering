@@ -19,7 +19,8 @@ All numbers are for MovieLens 100K. The generated result tables are in
 - We integrated his SVD++ baseline, his per-user temporal split and his
   label-permutation leakage audit. Our soft clustering now runs on top of SVD++ as a
   residual correction. It improves SVD++ consistently but very little: 0.9080 → 0.9075
-  (−0.0006, better in 5/5 folds, Holm-adjusted p = 0.04).
+  (−0.0006, better in 5/5 folds, Holm-adjusted p = 0.04). The same correction without
+  clusters (K = 1) reaches 0.9079, and FCM is not significantly better than it.
 
 ## 2. What Radek did
 
@@ -110,8 +111,9 @@ replacing it:
   numbers comparable with Table 3. It also gives five folds for paired tests.
 - **Per-user temporal split** (last 20% of each user's ratings) predicts the future
   from the past and is closer to deployment. Every method gets worse (SVD++ 0.908 →
-  0.955) and the ranking stays the same. It is a single split, so it gives no
-  fold-level test.
+  0.955). The ranking stays the same except for one pair: the K-Means residual is
+  slightly worse than plain SVD++ on random folds and slightly better here (0.9544 vs
+  0.9547). It is a single split, so it gives no fold-level test.
 - **Global temporal split** mostly measures cold start: 17,048 of 20,000 test
   ratings come from users without training ratings.
 
@@ -146,6 +148,7 @@ SVD++ averaged over 3 seeds, residual shrinkage λ = 25 fixed in advance).
 | AE + FCM (Phase 2)                  |        1.0264 |            1.0766 |          1.0382 |
 | ALS user and item biases            |        0.9458 |            0.9986 |          1.0300 |
 | SVD++ with GHRS features            |        0.9080 |            0.9547 |          1.0281 |
+| SVD++ + K = 1 residual (control)    |        0.9079 |            0.9536 |          1.0281 |
 | SVD++ + K-Means residual            |        0.9087 |            0.9544 |          1.0298 |
 | SVD++ + FCM residual                |        0.9075 |            0.9535 |          1.0281 |
 | SVD++ + VAE + FCM + TF-IDF residual |        0.9073 |            0.9534 |          1.0281 |
@@ -155,24 +158,43 @@ Paired tests on the random folds (corrected t-test, Holm):
 - every SVD++ variant beats the GHRS reproduction by about 0.168 (5/5 folds, p < 1e-6);
 - the FCM residual beats plain SVD++ by 0.0006 (5/5 folds, p = 0.04), the full Phase 2
   stack by 0.0007 (5/5 folds, p = 0.06), while the hard K-Means residual is 0.0006
-  worse (1/5 folds better). The temporal split shows the same order (−0.0012 for FCM).
+  worse (1/5 folds better, p = 0.24);
+- the same residual correction without clusters (K = 1, a per-movie residual mean) is
+  the control for the partition itself. It gives 0.9079 (3/5 folds better than SVD++).
+  FCM beats it by 0.0004 (4/5 folds, Holm p = 0.24) and the full stack by 0.0006
+  (5/5 folds, p = 0.08); neither difference is significant;
+- on the temporal split FCM improves SVD++ by 0.0012, but the K = 1 control by 0.0011.
 
-The label-permutation audit changes the strict predictions by at most 7.2e-6, below
-the run-to-run noise of 1.1e-5, and the leaky H3 protocol by up to 4.1 rating points.
+So most of the residual gain on the temporal split, and part of it on the random
+folds, is a per-movie correction that needs no clusters.
+
+The label-permutation audit changes the strict predictions by at most 3.3e-6, below
+the run-to-run noise of 6.4e-6 (both vary from run to run at this level), and the
+leaky H3 protocol by up to 0.36 rating points. In H3 the test ratings enter only the
+cluster means of the SVD++ residuals. An earlier version of the audit also fitted SVD++
+itself on the test ratings in H3 and reported 4.1, more than the width of the rating
+scale. That leak went beyond H3, and the final predictions are not clipped to [1, 5].
+The fix (`Experiment.svdpp_offsets`) does not touch the strict protocol. Its final
+predictions leave [1, 5] for about 0.14% of the ratings (FCM residual: 0.92-5.17),
+and clipping them would lower RMSE by at most 1.4e-5 per fold.
 
 ## 7. What can be claimed
 
 1. GHRS as published is not reproducible: 1.076 under a correct protocol; 0.887
    appears only with target leakage and at the wrong K (both teams, independently).
-2. The paper's architecture is limited by its prediction rule, not by its
-   representation: adding biases and factorisation with the same GHRS features gives
-   0.908 (SVD++) on the paper's own protocol, 0.168 better than the reproduction.
-3. Soft clustering is a consistent but small refinement on top of a strong model.
-   As a residual correction to SVD++, FCM beats both plain SVD++ and hard K-Means on
-   every fold and on the temporal split, but the gain is 0.0006-0.0012 RMSE. On its
-   own, without biases, its gain is a move towards the item mean.
+2. The paper's architecture is limited mainly by its prediction rule, which has no
+   user or item biases: biases alone give 0.946, and SVD++ with the same GHRS features
+   0.908, 0.168 better than the reproduction. We did not run SVD++ without the GHRS
+   features, so the share of the features and of the latent factors is not separated.
+3. Soft clustering is at most a small refinement on top of a strong model. As a
+   residual correction to SVD++, FCM beats plain SVD++ on every fold (0.0006), but the
+   same correction without clusters gets most of the way there, and the difference
+   to it is not significant. On its own, without biases, the FCM gain is a move
+   towards the item mean.
 4. VAE and the TF-IDF graph do not add measurably to FCM (0.9073 vs 0.9075).
-5. No method beats the item mean for users without any ratings.
+5. Cold start stays hard: in Phase 2 no clustering variant beats the item mean for
+   users without ratings, and on the mostly cold-start global split SVD++ is only
+   slightly better than it (1.028 vs 1.037).
 
 What should not be claimed: that soft clustering "drops the RMSE massively", or that
 the Phase 2 result of 1.026 improves on GHRS for a reason other than smoothing.

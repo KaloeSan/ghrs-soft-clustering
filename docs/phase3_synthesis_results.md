@@ -12,21 +12,23 @@ MovieLens 100K. Clustering seeds [42, 0, 1]; SVD++ predictions averaged over see
 | AE + FCM (Phase 2)                  | Phase 2   | 1.0264 |   0.0022 | 0.8186 |    0.6813 | 0.7237 |
 | ALS user and item biases            | reference | 0.9458 |          | 0.7500 |    0.7320 | 0.7428 |
 | SVD++ with GHRS features            | synthesis | 0.9080 |          | 0.7152 |    0.7484 | 0.7619 |
+| SVD++ + K = 1 residual              | reference | 0.9079 |          | 0.7141 |    0.7481 | 0.7609 |
 | SVD++ + K-Means residual            | synthesis | 0.9087 | 2.86e-04 | 0.7148 |    0.7471 | 0.7609 |
 | SVD++ + FCM residual                | synthesis | 0.9075 | 7.19e-05 | 0.7140 |    0.7478 | 0.7627 |
 | SVD++ + VAE + FCM + TF-IDF residual | synthesis | 0.9073 | 1.67e-04 | 0.7139 |    0.7481 | 0.7624 |
 | Item mean                           | reference | 1.0246 |          | 0.8174 |    0.6841 | 0.7188 |
 
-Per-fold paired differences in RMSE (negative = better); p: corrected resampled t-test (Nadeau & Bengio 2003, test/train ratio 0.25), Holm-adjusted per column.
+Per-fold paired differences in RMSE (negative = better); p: corrected resampled t-test (Nadeau & Bengio 2003, test/train ratio 0.25), Holm-adjusted per column. The K = 1 control is compared with SVD++ as a separate single test. The soft partitions are also compared with the hard K-Means residual (KMres columns).
 
-| variant                             | delta_vs_GHRS | p_vs_GHRS | folds_better_vs_GHRS | delta_vs_SVDpp | p_vs_SVDpp | folds_better_vs_SVDpp |
-| ----------------------------------- | ------------: | --------: | -------------------- | -------------: | ---------: | --------------------- |
-| AE + FCM (Phase 2)                  |       -0.0498 |  1.03e-05 | 5/5                  |                |            |                       |
-| ALS user and item biases            |       -0.1304 |  3.67e-06 | 5/5                  |                |            |                       |
-| SVD++ + FCM residual                |       -0.1687 |  2.85e-07 | 5/5                  |      -5.67e-04 |     0.0375 | 5/5                   |
-| SVD++ + K-Means residual            |       -0.1674 |  2.51e-07 | 5/5                  |       6.49e-04 |     0.2360 | 1/5                   |
-| SVD++ + VAE + FCM + TF-IDF residual |       -0.1688 |  2.85e-07 | 5/5                  |      -7.05e-04 |     0.0590 | 5/5                   |
-| SVD++ with GHRS features            |       -0.1681 |  2.85e-07 | 5/5                  |                |            |                       |
+| variant                             | delta_vs_GHRS | p_vs_GHRS | folds_better_vs_GHRS | delta_vs_SVDpp | p_vs_SVDpp | folds_better_vs_SVDpp | delta_vs_K1res | p_vs_K1res | folds_better_vs_K1res | delta_vs_KMres | p_vs_KMres | folds_better_vs_KMres |
+| ----------------------------------- | ------------: | --------: | -------------------- | -------------: | ---------: | --------------------- | -------------: | ---------: | --------------------- | -------------: | ---------: | --------------------- |
+| AE + FCM (Phase 2)                  |       -0.0498 |  1.03e-05 | 5/5                  |                |            |                       |                |            |                       |                |            |                       |
+| ALS user and item biases            |       -0.1304 |  3.67e-06 | 5/5                  |                |            |                       |                |            |                       |                |            |                       |
+| SVD++ + FCM residual                |       -0.1687 |  3.42e-07 | 5/5                  |      -5.67e-04 |     0.0375 | 5/5                   |      -4.13e-04 |     0.2387 | 4/5                   |        -0.0012 |     0.0252 | 5/5                   |
+| SVD++ + K = 1 residual              |       -0.1682 |  3.42e-07 | 5/5                  |      -1.54e-04 |     0.6365 | 3/5                   |                |            |                       |                |            |                       |
+| SVD++ + K-Means residual            |       -0.1674 |  2.93e-07 | 5/5                  |       6.49e-04 |     0.2360 | 1/5                   |       8.03e-04 |     0.2387 | 0/5                   |                |            |                       |
+| SVD++ + VAE + FCM + TF-IDF residual |       -0.1688 |  3.42e-07 | 5/5                  |      -7.05e-04 |     0.0590 | 5/5                   |      -5.51e-04 |     0.0792 | 5/5                   |        -0.0014 |     0.0247 | 5/5                   |
+| SVD++ with GHRS features            |       -0.1681 |  3.42e-07 | 5/5                  |                |            |                       |                |            |                       |                |            |                       |
 
 ## temporal per user (last 20%)
 
@@ -36,6 +38,7 @@ Per-fold paired differences in RMSE (negative = better); p: corrected resampled 
 | AE + FCM (Phase 2)                  | Phase 2   | 1.0766 |   0.0026 | 0.8624 |    0.6576 | 0.6349 |
 | ALS user and item biases            | reference | 0.9986 |          | 0.7950 |    0.7031 | 0.6861 |
 | SVD++ with GHRS features            | synthesis | 0.9547 |          | 0.7548 |    0.7286 | 0.7012 |
+| SVD++ + K = 1 residual              | reference | 0.9536 |          | 0.7528 |    0.7296 | 0.6989 |
 | SVD++ + K-Means residual            | synthesis | 0.9544 | 3.13e-04 | 0.7539 |    0.7287 | 0.7000 |
 | SVD++ + FCM residual                | synthesis | 0.9535 | 1.88e-04 | 0.7533 |    0.7287 | 0.7016 |
 | SVD++ + VAE + FCM + TF-IDF residual | synthesis | 0.9534 | 2.52e-05 | 0.7532 |    0.7286 | 0.7007 |
@@ -43,11 +46,27 @@ Per-fold paired differences in RMSE (negative = better); p: corrected resampled 
 
 A single split: no fold-level test. sd_seeds is the spread over clustering seeds.
 
+## temporal global (latest 20%)
+
+| variant                             | group     |   rmse | sd_seeds |    mae | precision | recall |
+| ----------------------------------- | --------- | -----: | -------: | -----: | --------: | -----: |
+| GHRS reproduction (AE + K-Means)    | Phase 1   | 1.1466 |   0.0301 | 0.9056 |    0.6374 | 0.7193 |
+| AE + FCM (Phase 2)                  | Phase 2   | 1.0382 |   0.0026 | 0.8342 |    0.6714 | 0.7424 |
+| ALS user and item biases            | reference | 1.0300 |          | 0.8214 |    0.6655 | 0.8023 |
+| SVD++ with GHRS features            | synthesis | 1.0281 |          | 0.8233 |    0.6752 | 0.7550 |
+| SVD++ + K = 1 residual              | reference | 1.0281 |          | 0.8222 |    0.6763 | 0.7540 |
+| SVD++ + K-Means residual            | synthesis | 1.0298 | 5.44e-04 | 0.8242 |    0.6743 | 0.7543 |
+| SVD++ + FCM residual                | synthesis | 1.0281 | 1.24e-04 | 0.8228 |    0.6751 | 0.7568 |
+| SVD++ + VAE + FCM + TF-IDF residual | synthesis | 1.0281 | 9.08e-05 | 0.8225 |    0.6761 | 0.7558 |
+| Item mean                           | reference | 1.0366 |          | 0.8314 |    0.6788 | 0.7327 |
+
+A single split: no fold-level test. sd_seeds is the spread over clustering seeds.
+
 ## Label-permutation audit (fold u1)
 
-Test labels shuffled, predictions recomputed from scratch. 'noise' is the largest difference between two identical runs, 'change' the largest difference after shuffling.
+Test labels shuffled, predictions recomputed from scratch. 'noise' is the largest difference between two identical runs, 'change' the largest difference after shuffling. In H3 the test ratings enter only the cluster means of the SVD++ residuals; SVD++ itself is fitted on the training ratings, so a shuffle moves a prediction by less than 4.
 
 | configuration                                                |    noise |   change | verdict                      |
 | ------------------------------------------------------------ | -------: | -------: | ---------------------------- |
-| SVD++ + FCM residual, strict protocol                        | 1.14e-05 | 7.17e-06 | no dependence on test labels |
-| SVD++ + FCM residual, test ratings in the cluster means (H3) | 1.95e-06 |   4.1128 | depends on test labels       |
+| SVD++ + FCM residual, strict protocol                        | 6.44e-06 | 3.34e-06 | no dependence on test labels |
+| SVD++ + FCM residual, test ratings in the cluster means (H3) | 3.80e-06 |   0.3606 | depends on test labels       |

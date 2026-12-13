@@ -35,7 +35,7 @@ averaged over 5 random seeds:
 | Model                          |          RMSE | Precision | Recall |
 | ------------------------------ | ------------: | --------: | -----: |
 | GHRS, as reported in the paper |         0.887 |     0.771 |  0.799 |
-| GHRS, this implementation      | 1.076 ± 0.001 |     0.664 |  0.724 |
+| GHRS, this implementation      | 1.076 ± 0.001 |     0.664 |  0.723 |
 | Item mean (reference)          |         1.025 |           |        |
 | Global mean (reference)        |         1.126 |           |        |
 
@@ -62,7 +62,7 @@ and the figures for the paper in [`figs/`](figs/).
 | VAE + FCM + TF-IDF              | 1.0255 | -0.0505 (p < 0.001) | All three contributions; better in 5/5 folds  |
 
 Soft clustering with fuzzy c-means lowers the RMSE by about 0.05 compared with the
-baseline, with similar gains for cold-start users. The controls show where the gain comes
+baseline, and by about 0.10 for cold-start users (1.133 to 1.030). The controls show where the gain comes
 from. The same FCM partitions used as hard labels score like the baseline. RMSE falls
 steadily as the memberships get softer, and the best soft variants reach the level of
 GHRS with a single cluster (item means). So the gain comes from averaging over clusters
@@ -122,6 +122,7 @@ original/                 the authors' unmodified script and feature files
 datasets/ml-100k/         MovieLens 100K
 docs/                     paper, presentations, Phase 1 audit, Phase 2 and 3 results, synthesis report
 figs/                     architecture diagram and the figures written by run_phase2.py and run_final_synthesis.py
+paper/                    short paper in Polish (Springer LNCS) and the files for the course submission
 outputs/                  generated results (not tracked by git)
 ```
 

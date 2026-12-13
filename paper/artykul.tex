@@ -1,0 +1,371 @@
+\documentclass[runningheads,orivec]{llncs}
+
+% Fonts as in the LNCS sample (samplepaper.tex v2.25): Times via newtx with T1 encoding.
+% pdfLaTeX is the required build. Under LuaLaTeX newtxtext switches to fontspec itself.
+\usepackage{iftex}
+\usepackage{amsmath}
+\ifPDFTeX
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+\fi
+\usepackage{newtxtext}
+\usepackage[varvw]{newtxmath}
+\usepackage[polish]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+% URLs in black roman type, as in the printed LNCS volumes.
+\urlstyle{rm}
+
+% figs/ holds the figures in the self-contained submission archive, ../figs/ in the repository.
+\graphicspath{{figs/}{../figs/}}
+
+% Polish captions, keywords and author list (llncs defines only English, French and German).
+\addto\captionspolish{%
+    \renewcommand{\abstractname}{Streszczenie.}%
+    \renewcommand{\figurename}{Rys.}%
+    \renewcommand{\tablename}{Tabela}%
+    \renewcommand{\refname}{Literatura}%
+}
+\renewcommand{\keywordname}{{\bfseries Słowa kluczowe:}}
+\renewcommand{\andname}{i}
+\renewcommand{\lastandname}{\unskip{} i}
+
+% Floats may share a page with text but should not fill it on their own.
+\renewcommand{\topfraction}{0.75}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.15}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{2}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{3}
+\setlength{\textfloatsep}{10pt plus 8pt minus 2pt}
+\setlength{\floatsep}{10pt plus 8pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\begin{document}
+
+\title{Miękkie metody klastrowania w~grafowo-hybrydowych systemach rekomendacyjnych}
+\titlerunning{Miękkie metody klastrowania w~systemach rekomendacyjnych}
+
+\author{Kamil Kostka \and Radosław Jarzyński \and Maciej Jeżewski \and Michał Gagoś}
+\authorrunning{K. Kostka i~in.}
+\institute{Politechnika Lubelska, Lublin, Polska}
+
+\maketitle
+
+\begin{abstract}
+Celem pracy jest ocena, czy miękkie metody klastrowania poprawiają grafowo-hybrydowy
+system rekomendacyjny GHRS, który przewiduje oceny jako średnie w~klastrach
+użytkowników. Odtworzony pełny potok GHRS daje na zbiorze MovieLens 100K RMSE 1,076
+w~\mbox{5-krotnej} walidacji krzyżowej i~nie potwierdza deklarowanego wyniku 0,887.
+Zbadaliśmy miękkie przypisanie do klastrów (GMM, FCM), wariacyjny autoenkoder (VAE), graf
+z~warunkiem podobieństwa profili gatunkowych TF-IDF oraz syntezę z~modelem SVD++,
+w~której klastry modelują jego rezydua. FCM obniża RMSE do 1,026 oraz do 1,030 dla
+użytkowników bez historii ocen (zimny start, wobec 1,133), co odpowiada wygładzeniu
+prognozy do poziomu średniej ocen filmu (1,025). SVD++ z~cechami GHRS osiąga 0,908,
+rezydualna korekta FCM obniża błąd do 0,9075 ($p = 0{,}04$), a~wariant z~VAE
+i~TF-IDF do 0,9073 ($p = 0{,}06$). Przewaga nad tą samą korektą bez klastrów ($K = 1$) jest jednak
+nieistotna ($p = 0{,}24$), a~w~podziale temporalnym znikoma. Główny zysk wynika z~uwzględnienia obciążeń
+w~regule predykcji, bo same obciążenia użytkownika i~filmu dają RMSE 0,946. Test
+permutacji etykiet potwierdza brak zależności prognoz SVD++ z~FCM od ocen testowych.
+
+\keywords{systemy rekomendacyjne \and rekomendacje hybrydowe \and klastrowanie rozmyte
+\and wariacyjny autoenkoder \and zimny start \and SVD++ \and MovieLens.}
+\end{abstract}
+
+
+\section{Wprowadzenie}
+
+Filtrowanie kolaboracyjne korzysta tylko z~historii ocen, dlatego zawodzi przy
+\emph{zimnym starcie}, gdy nowy użytkownik lub film nie ma ocen. Systemy hybrydowe
+uzupełniają je demografią lub gatunkami filmów~\cite{adomavicius2005toward}. Dziedzinę
+zdominowały modele głębokie~\cite{zhang2019deep}, ale analizy odtwarzalności pokazały,
+że wiele nowych metod przegrywa z~dobrze dostrojonymi prostymi
+modelami~\cite{ferraridacrema2019progress}. Ważone klastrowanie użytkowników stosowano
+już w~filtrowaniu kolaboracyjnym~\cite{salah2016dynamic}. W~odróżnieniu od wcześniejszych
+prac izolujemy efekt wygładzania kontrolą z~etykietami twardymi i~modelem
+jednoklastrowym ($K = 1$).
+
+\looseness=-1
+Artykułem bazowym jest GHRS~\cite{darban2022ghrs}. Metoda grupuje użytkowników
+algorytmem K-Means w~przestrzeni cech grafu podobieństwa i~danych demograficznych,
+skompresowanych autoenkoderem, a~ocenę przewiduje jako średnią ocen filmu w~klastrze.
+Autorzy podają dla MovieLens 100K RMSE 0,887, precyzję 0,771 i~czułość 0,799, ale
+opublikowali tylko kod kroków 1-3 (ekstrakcja cech). Kroki 4-7 jedynie
+opisano, a~zgłoszenie w~ich repozytorium\footnote{Zgłoszenie błędu nr~1 w~repozytorium autorów
+GHRS, \url{https://github.com/hadoov/GHRS/issues/1}, dostęp: 02.12.2026.}
+raportuje niezależną implementację z~RMSE około 1,08.
+
+Celem artykułu jest sprawdzenie odtwarzalności GHRS, ocena, czy miękkie klastrowanie
+i~zmiany reprezentacji poprawiają predykcję, także przy zimnym starcie, oraz ustalenie,
+ile wnosi klastrowanie w~połączeniu z~modelem faktoryzacyjnym. Elementami nowości są
+otwarta rekonstrukcja kroków 4-7 z~audytem 13 hipotez błędów ewaluacji, miękkie
+klastrowanie (GMM, FCM), wariacyjny autoenkoder,
+graf z~warunkiem podobieństwa profili TF-IDF oraz synteza z~SVD++, w~której klastry
+modelują rezydua, z~oceną temporalną. Kod wszystkich eksperymentów jest publicznie
+dostępny\footnote{Repozytorium kodu źródłowego i~wyników eksperymentów,
+\url{https://github.com/KaloeSan/ghrs-soft-clustering}, dostęp: 02.12.2026.}.
+
+
+\section{Materiał i~metody}
+
+\subsection{Zbiór danych i~protokół ewaluacji}
+
+MovieLens 100K~\cite{harper2015movielens} zawiera 100\,000 ocen w~skali 1-5
+wystawionych przez 943 użytkowników dla 1682 filmów, a~także wiek, płeć i~zawód
+użytkowników oraz 19 flag gatunkowych filmów. Każdy użytkownik ma co najmniej 20 ocen,
+ale macierz ocen jest wypełniona tylko w~6,3\%, a~141 filmów ma po jednej ocenie
+(rys.~\ref{fig:dane}).
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.78\textwidth]{fig0_dataset_exploration.pdf}
+    \caption{MovieLens 100K: rozkład ocen (z~lewej) oraz liczba ocen na użytkownika
+    i~na film, posortowana malejąco (z~prawej, skala logarytmiczna).}
+    \label{fig:dane}
+\end{figure}
+
+Stosujemy 5-krotną walidację krzyżową jak w~\cite{darban2022ghrs} na podziałach
+\mbox{u1-u5} (80/20). Graf, cechy, autoenkoder i~klastry wyznaczamy w~każdym foldzie
+tylko z~danych treningowych, a~wyniki uśredniamy po 5 ziarnach losowych (3
+w~syntezie). Precyzję i~czułość liczymy łącznie dla ocen testowych foldu.
+Film jest trafny, gdy ma ocenę 4 lub 5 jak w~\cite{darban2022ghrs}, a~rekomendowany przy
+prognozie co najmniej 3,5 (tego progu~\cite{darban2022ghrs} nie podaje).
+
+\subsection{Odtworzony potok GHRS i~audyt}
+
+Ekstrakcję cech (kroki 1-3) odtworzyliśmy z~kodu autorów (zgodność z~ich plikami
+do~\mbox{$1{,}7 \cdot 10^{-15}$}). Krawędź grafu łączy
+użytkowników, którzy wystawili te same oceny co najmniej
+$\lceil \alpha \cdot 1682 \rceil = 17$ filmom ($\alpha = 0{,}01$), a~sześć miar
+centralności i~dane demograficzne tworzą 35 cech. Autoenkoder 35-16-4-16-35 i~K-Means z~$K = 8$ odtworzyliśmy według opisu
+i~rysunków z~\cite{darban2022ghrs}. Prognozą jest średnia ocena filmu w~klastrze
+użytkownika, a~gdy jej brak, średnia filmów o~tych samych gatunkach, klastra lub globalna.
+
+Symulator błędów ewaluacji odtwarza 13 hipotez, m.in. budowę grafu na
+wszystkich ocenach, użycie ocen testowych w~średnich klastrów i~ocenę na
+danych treningowych. W~teście permutacji etykiet losowo tasujemy oceny testowe
+foldu u1 (ten sam kod dla wszystkich foldów) i~liczymy prognozy od nowa. Poprawny
+protokół zmienia je najwyżej o~szum numeryczny między dwoma identycznymi przebiegami.
+
+\subsection{Miękkie klastrowanie, VAE i~graf TF-IDF}
+
+W~algorytmie FCM~\cite{bezdek1981pattern} (stop, gdy środki klastrów zmieniają się
+o~mniej niż $10^{-6}$) waga użytkownika $u$ w~klastrze $c$ zależy od odległości $d_{uc}$
+kodu $z_u$ od środków, a~w~modelu GMM (pełne macierze kowariancji) jest prawdopodobieństwem
+a~posteriori:
+\begin{equation}
+    w^{\mathrm{FCM}}_{uc} = \Bigl(\sum_{c'=1}^{K} (d_{uc}/d_{uc'})^{2/(m-1)}\Bigr)^{-1},
+    \qquad w^{\mathrm{GMM}}_{uc} = p(c \mid z_u),
+\end{equation}
+gdzie współczynnik rozmycia $m > 1$ steruje miękkością przypisania (standardowe $m = 2$
+przyjęliśmy a~priori, bez strojenia). Średnie klastrowe ważymy przynależnością,
+a~prognoza jest wartością oczekiwaną:
+\begin{equation}
+    \mathit{CI}_{ci} = \frac{\sum_{v} w_{vc}\, r_{vi}}{\sum_{v} w_{vc}}, \qquad
+    \hat r_{ui} = \sum_{c=1}^{K} w_{uc}\, \mathit{CI}_{ci},
+    \label{eq:soft}
+\end{equation}
+\looseness=-1
+gdzie sumy obejmują użytkowników $v$, którzy ocenili film $i$. Dla wag 0/1 wzór
+sprowadza się do reguły z~\cite{darban2022ghrs}. Gdy $\sum_v w_{vc} < 0{,}5$, także dla
+filmu bez ocen treningowych, $\mathit{CI}_{ci}$ zastępujemy jak w~GHRS. Wariacyjny autoenkoder
+(VAE)~\cite{kingma2014vae} koduje 35 cech jako rozkład $\mathcal{N}(\mu_z, \sigma_z^2)$
+w~$\mathbb{R}^4$ (Nadam, 100 epok). Funkcja straty łączy błąd rekonstrukcji
+z~dywergencją Kullbacka-Leiblera o~wadze $\beta = 1$, a~klastrujemy wektory
+średnich $\mu_z$. W~grafie TF-IDF krawędź wymaga
+dodatkowo, by profile gatunkowe użytkowników (liczby ocen w~19 gatunkach,
+ważone \mbox{TF-IDF}) miały podobieństwo kosinusowe co najmniej 0,95. W~grafie kontrolnym
+losujemy z~grafu podobieństwa tyle samo krawędzi co \mbox{TF-IDF}.
+
+\subsection{Synteza z~SVD++ i~testy istotności}
+
+Model SVD++~\cite{koren2008factorization} rozszerzyliśmy o~35 cech GHRS $f_u$ oraz flagi
+gatunków $g_i$. Przez $N(u)$ oznaczamy filmy ocenione przez $u$,
+a~$\bar y_u = |N(u)|^{-1/2} \sum_{j \in N(u)} y_j$:
+\begin{equation}
+    \hat r^{\,S}_{ui} = \mu + b_u + b_i + (p_u + \bar y_u + A f_u)^{\top} (q_i + B g_i)
+    + \theta^{\top} f_u + \phi^{\top} g_i ,
+\end{equation}
+gdzie $b_u$, $b_i$ to obciążenia (ang.~\emph{bias}), $p_u$, $q_i$, $y_j$ czynniki
+ukryte wymiaru $k = 32$, a~$A$, $B$, $\theta$, $\phi$ wagi cech. Uczymy go algorytmem Adam
+(współczynnik uczenia 0,03, do 400 epok) z~karą $L_2$ o~współczynniku 0,1 i~wczesnym
+zatrzymaniem na wydzielonych 5\% danych treningowych. Prognozę obcinamy do $[1, 5]$
+i~uśredniamy po 3 modelach z~różnymi ziarnami. Dodatkowym punktem odniesienia jest model
+samych obciążeń $\mu + b_u + b_i$ uczony metodą ALS. Klastry modelują rezydua
+$e_{ui} = r_{ui} - \hat r^{\,S}_{ui}$. Ich średnie ściągamy z~siłą $\lambda$
+ku priorowi $P = 0$, więc korekta zanika przy małej liczbie ocen:
+\begin{equation}
+    \hat r_{ui} = \hat r^{\,S}_{ui}
+    + \sum_{c=1}^{K} w_{uc}\, \frac{\sum_v w_{vc}\, e_{vi}}{\sum_v w_{vc} + \lambda}
+    \qquad (\lambda = 25).
+\end{equation}
+\looseness=-1
+Tę heurystyczną wartość przyjęliśmy a~priori, bez strojenia. Rezydua treningowe
+liczymy metodą \emph{out-of-fold} (5 wewnętrznych podziałów), bo błędy na danych
+uczących są zaniżone. Kontrolą jest ta sama korekta bez klastrów ($K = 1$). W~podziale temporalnym ostatnie 20\% ocen każdego użytkownika trafia do
+testu. Różnice RMSE oceniamy skorygowanym testem $t$ dla powtarzanego
+próbkowania~\cite{nadeau2003inference} z~korektą Holma~\cite{holm1979simple}
+w~obrębie każdej rodziny porównań (warianty kontrolne z~$K = 1$ testujemy pojedynczo) na poziomie istotności 0,05.
+
+
+\section{Wyniki}
+
+\subsection{Odtworzenie i~audyt}
+
+Odtworzony potok daje RMSE $1{,}076 \pm 0{,}001$ (odchylenie między
+ziarnami), precyzję 0,664 i~czułość 0,723. Strojenie $\alpha$, $K$ i~hiperparametrów pominiętych w~opisie obniżyło RMSE jedynie do 1,025 (przy
+zapadnięciu podziału do jednego klastra), a~17 wariantów autoenkodera dało od 1,070
+do 1,079. Wartość 0,887 pojawia się wyłącznie w~symulowanych wariantach z~wyciekiem
+ocen testowych i~przy $K$ rzędu 20-24 (zamiast $K = 8$), a~przy czułości 0,799
+precyzja sięga tylko 0,73-0,75. Przy $K = 8$ nawet najlepszy znaleziony podział,
+dobrany z~użyciem ocen testowych, daje RMSE 0,902.
+
+\subsection{Miękkie klastrowanie, VAE i~graf TF-IDF}
+
+FCM obniża RMSE o~0,05 w~każdym foldzie, a~przy zimnym starcie (10\% użytkowników
+bez ocen, 3 losowania) o~0,103 (tab.~\ref{tab:faza2}). AE + GMM przypisuje
+niemal twardo (średnia maks. waga 0,99). VAE + GMM ma wagi bardziej
+rozmyte (0,94) i~poprawia baseline o~0,01. VAE z~K-Means nie poprawia
+RMSE, a~graf TF-IDF wypada jak graf kontrolny (przy zimnym starcie ma niższe
+średnie RMSE: 1,115 wobec 1,149, bez testu istotności).
+
+\begin{table}[!htb]
+    \centering
+    \caption{Rozszerzenia (5 ziaren). $\Delta$ (przed zaokrągleniem) i~$p$: porównanie
+    z~baseline (test Nadeau-Bengio z~korektą Holma dla 8 rozszerzeń i~5 kontroli, pełna
+    tabela w~repozytorium, dla kontroli $K = 1$ test pojedynczy). Foldy: liczba foldów
+    z~niższym RMSE. Zimny start: RMSE dla nowych użytkowników.}
+    \label{tab:faza2}
+    \small\setlength{\tabcolsep}{3.4pt}
+    \begin{tabular}{lccccc}
+        \toprule
+        Wariant & RMSE & $\Delta$ & $p$ & Foldy & Zimny start \\
+        \midrule
+        Baseline (AE + K-Means) & 1,0761 & & & & 1,133 \\
+        VAE + K-Means & 1,0788 & $+0{,}0028$ & 1,00 & 0/5 & 1,138 \\
+        Graf TF-IDF + AE + K-Means & 1,0777 & $+0{,}0016$ & 1,00 & 1/5 & 1,115 \\
+        AE + GMM & 1,0727 & $-0{,}0034$ & 0,15 & 5/5 & 1,120 \\
+        VAE + GMM & 1,0657 & $-0{,}0103$ & 0,016 & 5/5 & 1,101 \\
+        AE + FCM & 1,0263 & $-0{,}0497$ & $3{,}5 \cdot 10^{-5}$ & 5/5 & 1,030 \\
+        VAE + FCM + TF-IDF & 1,0255 & $-0{,}0505$ & $1{,}3 \cdot 10^{-4}$ & 5/5 & 1,031 \\
+        \midrule
+        AE + FCM, etykiety twarde & 1,0768 & $+0{,}0008$ & 1,00 & 0/5 & 1,141 \\
+        Graf kontrolny (losowe krawędzie) & 1,0770 & $+0{,}0010$ & 1,00 & 3/5 & 1,149 \\
+        Jeden klaster ($K = 1$) & 1,0246 & $-0{,}0515$ & $2{,}1 \cdot 10^{-6}$ & 5/5 & 1,024 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Źródło poprawy wskazują kontrole: partycje FCM jako etykiety twarde dają 1,077 (poziom
+baseline), a~model z~jednym klastrem ($K = 1$, średnia ocen filmu) 1,025.
+Rysunek~\ref{fig:rozmycie} pokazuje mechanizm: wraz ze wzrostem $m$ wagi się
+spłaszczają (dla $m = 3$ średnia maks. waga to 0,36 przy $1/K = 0{,}125$), a~RMSE dąży
+do poziomu $K = 1$.
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.78\textwidth]{fig2_fuzziness.pdf}
+    \caption{AE + FCM w~funkcji $m$: RMSE (lewa oś) i~średnia maks. przynależność
+    (prawa oś).}
+    \label{fig:rozmycie}
+\end{figure}
+
+\subsection{Synteza z~SVD++}
+
+Zastąpienie reguły predykcji modelem SVD++ z~tymi samymi cechami GHRS obniża RMSE
+z~1,076 do 0,908 we wszystkich foldach ($p < 10^{-6}$, rys.~\ref{fig:rmse},
+tab.~\ref{tab:synteza}), a~same obciążenia dają już 0,946. Korekta
+klastrowa wnosi znacznie mniej. FCM poprawia SVD++
+o~0,0006 ($p = 0{,}04$), a~twarde K-Means nie poprawia go wcale. Kontrola $K = 1$ nie
+różni się istotnie od SVD++ ($p = 0{,}64$). FCM jest od niej lepsze o~0,0004 (4 z~5
+foldów, $p = 0{,}24$), a~wariant VAE + FCM + TF-IDF o~0,0006 (5 z~5, $p = 0{,}08$).
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.78\textwidth]{fig1_rmse_comparison.pdf}
+    \caption{RMSE modeli (foldy \mbox{u1-u5}, te same 3 ziarna dla wszystkich wariantów,
+    słupki błędu: odchylenie standardowe między ziarnami). Oś pionowa zaczyna się od
+    0,85.}
+    \label{fig:rmse}
+\end{figure}
+
+\begin{table}[!htb]
+    \centering
+    \caption{Synteza z~SVD++ (3 ziarna). $\Delta$ (przed zaokrągleniem), $p$ i~Foldy:
+    porównanie z~SVD++ w~podziale losowym (dla kontroli $K = 1$ test pojedynczy). Ostatnia
+    kolumna: RMSE w~podziale temporalnym.}
+    \label{tab:synteza}
+    \small\setlength{\tabcolsep}{3.8pt}
+    \begin{tabular}{lccccc}
+        \toprule
+        Model & RMSE & $\Delta$ & $p$ & Foldy & Temporalny \\
+        \midrule
+        Same obciążenia (ALS) & 0,9458 & & & & 0,9986 \\
+        SVD++ z~cechami GHRS & 0,9080 & & & & 0,9547 \\
+        \quad + rezydua, $K = 1$ (kontrola) & 0,9079 & $-0{,}0002$ & 0,64 & 3/5 & 0,9536 \\
+        \quad + rezydua K-Means & 0,9087 & $+0{,}0006$ & 0,24 & 1/5 & 0,9544 \\
+        \quad + rezydua FCM & 0,9075 & $-0{,}0006$ & 0,04 & 5/5 & 0,9535 \\
+        \quad + rezydua VAE + FCM + TF-IDF & 0,9073 & $-0{,}0007$ & 0,06 & 5/5 & 0,9534 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+W~podziale temporalnym błędy rosną (rys.~\ref{fig:temporalny}). Korekta FCM poprawia
+tam SVD++ o~0,0012, a~kontrola $K = 1$ o~0,0011. Rezydua K-Means, które w~podziale
+losowym pogarszały wynik o~0,0006, tu poprawiają go o~0,0003 (jedyna zmiana kolejności
+względem SVD++). W~podziale globalnym (20\% najnowszych ocen, w~85\% od nowych
+użytkowników) SVD++ osiąga 1,028 i~żadna korekta go nie poprawia. Permutacja
+etykiet zmienia prognozy SVD++ z~FCM najwyżej
+o~$3{,}3 \cdot 10^{-6}$, poniżej szumu numerycznego ($6{,}4 \cdot 10^{-6}$), a~w~protokole
+z~ocenami testowymi w~średnich klastrów nawet o~0,36.
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.78\textwidth]{fig4_temporal_robustness.pdf}
+    \caption{RMSE w~podziale losowym i~temporalnym (ostatnie 20\% ocen użytkownika
+    w~teście).}
+    \label{fig:temporalny}
+\end{figure}
+
+
+\section{Dyskusja i~wnioski}
+
+\subsection{Dyskusja wyników}
+
+\looseness=-1
+Zysk FCM w~modelu bez obciążeń nie wynika z~lepszego podziału użytkowników. Przy
+rosnącym $m$ prognoza~(\ref{eq:soft}) zbliża się do średniej ocen filmu, więc FCM
+wygładza szum klastrów jak regularyzacja, także przy zimnym starcie. Dlatego VAE
+i~graf TF-IDF, wpływające tylko na podział użytkowników, zmieniają wynik \mbox{AE + FCM}
+o~mniej niż 0,001, a~profil 19 gatunków jest prawdopodobnie zbyt zgrubny, by krawędzie TF-IDF
+poprawiały ogólne RMSE względem losowych. Na rezyduach
+SVD++ korekta bez klastrów daje w~podziale temporalnym prawie ten sam zysk co FCM,
+a~w~losowym przewaga FCM nad nią (0,0004) jest nieistotna, więc wkład samych klastrów
+jest niewielki i~niepewny. FCM przewyższa jednak K-Means w~obu podziałach, w~losowym
+o~0,0012 (5 z~5 foldów, $p = 0{,}025$).
+
+Głównym ograniczeniem GHRS jest reguła predykcji bez obciążeń użytkownika i~filmu, które
+same dają RMSE 0,946 (wkładu cech i~czynników ukrytych w~SVD++ nie rozdzielaliśmy). Symulacja hipotez i~najlepszy podział dla $K = 8$ (0,902)
+wskazują, że deklarowanego 0,887 reguła średnich w~klastrach nie osiąga bez wycieku
+ocen testowych.
+
+\subsection{Podsumowanie, ograniczenia i~dalsze prace}
+
+\looseness=-1
+W~praktyce regułę średnich w~klastrach warto zastąpić modelem z~obciążeniami
+i~czynnikami ukrytymi, a~miękkie klastrowanie traktować jako opcjonalną korektę
+jego błędów. Badanie obejmuje jeden mały zbiór i~5~foldów, a~podziały
+temporalne są pojedyncze. SVD++ nie ma składników czasowych, a~problem
+zimnego startu pozostaje otwarty. Planujemy dobór $K$, $m$ i~$\lambda$ na zbiorze walidacyjnym,
+badania na MovieLens 1M i~innych zbiorach z~metadanymi oraz budowę cech zimnego startu z~opisów filmów
+i~pierwszych ocen użytkownika.
+
+
+\clearpage
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}

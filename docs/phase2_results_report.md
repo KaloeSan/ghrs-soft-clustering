@@ -29,23 +29,24 @@ sd_seeds: spread of the overall RMSE over seeds. S2_folds: variance of the per-f
 
 ## Paired tests
 
-Per-fold differences in RMSE (negative = better). p: corrected resampled t-test (Nadeau & Bengio 2003, test/train ratio 0.25), Holm-adjusted over the 13 Phase 2 variants and controls. With 5 folds the p-values are approximate.
+Per-fold differences in RMSE (negative = better). p: corrected resampled t-test (Nadeau & Bengio 2003, test/train ratio 0.25), Holm-adjusted over the 13 Phase 2 variants and controls; the K = 1 reference is compared with the baseline as a separate single test. With 5 folds the p-values are approximate.
 
-| variant                          | group   | delta_vs_baseline | p_vs_baseline | folds_better_vs_baseline | delta_vs_K1 |  p_vs_K1 | folds_better_vs_K1 |
-| -------------------------------- | ------- | ----------------: | ------------: | ------------------------ | ----------: | -------: | ------------------ |
-| VAE + K-Means                    | phase 2 |            0.0028 |        1.0000 | 0/5                      |      0.0543 | 1.29e-04 | 0/5                |
-| AE + GMM                         | phase 2 |           -0.0034 |        0.1526 | 5/5                      |      0.0481 | 4.66e-05 | 0/5                |
-| AE + FCM                         | phase 2 |           -0.0497 |      3.50e-05 | 5/5                      |      0.0018 |   0.7617 | 1/5                |
-| TF-IDF graph + AE + K-Means      | phase 2 |            0.0016 |        1.0000 | 1/5                      |      0.0531 | 5.15e-05 | 0/5                |
-| VAE + GMM                        | phase 2 |           -0.0103 |        0.0163 | 5/5                      |      0.0411 | 2.75e-04 | 0/5                |
-| VAE + FCM                        | phase 2 |           -0.0491 |      7.81e-05 | 5/5                      |      0.0023 |   0.7617 | 2/5                |
-| VAE + GMM + TF-IDF               | phase 2 |           -0.0099 |        0.0070 | 5/5                      |      0.0415 | 8.61e-06 | 0/5                |
-| VAE + FCM + TF-IDF               | phase 2 |           -0.0505 |      1.29e-04 | 5/5                      |    9.32e-04 |   0.7617 | 2/5                |
-| AE + GMM (argmax)                | control |           -0.0017 |        1.0000 | 4/5                      |      0.0497 | 6.45e-05 | 0/5                |
-| AE + FCM (argmax)                | control |          7.66e-04 |        1.0000 | 0/5                      |      0.0522 | 2.12e-05 | 0/5                |
-| VAE + GMM (argmax)               | control |            0.0012 |        1.0000 | 1/5                      |      0.0527 | 9.93e-05 | 0/5                |
-| VAE + FCM (argmax)               | control |            0.0016 |        1.0000 | 1/5                      |      0.0531 | 1.08e-04 | 0/5                |
-| Random-edge graph + AE + K-Means | control |          9.66e-04 |        1.0000 | 3/5                      |      0.0524 | 1.29e-04 | 0/5                |
+| variant                          | group     | delta_vs_baseline | p_vs_baseline | folds_better_vs_baseline | delta_vs_K1 |  p_vs_K1 | folds_better_vs_K1 |
+| -------------------------------- | --------- | ----------------: | ------------: | ------------------------ | ----------: | -------: | ------------------ |
+| VAE + K-Means                    | phase 2   |            0.0028 |        1.0000 | 0/5                      |      0.0543 | 1.29e-04 | 0/5                |
+| AE + GMM                         | phase 2   |           -0.0034 |        0.1526 | 5/5                      |      0.0481 | 4.66e-05 | 0/5                |
+| AE + FCM                         | phase 2   |           -0.0497 |      3.50e-05 | 5/5                      |      0.0018 |   0.7617 | 1/5                |
+| TF-IDF graph + AE + K-Means      | phase 2   |            0.0016 |        1.0000 | 1/5                      |      0.0531 | 5.15e-05 | 0/5                |
+| VAE + GMM                        | phase 2   |           -0.0103 |        0.0163 | 5/5                      |      0.0411 | 2.75e-04 | 0/5                |
+| VAE + FCM                        | phase 2   |           -0.0491 |      7.81e-05 | 5/5                      |      0.0023 |   0.7617 | 2/5                |
+| VAE + GMM + TF-IDF               | phase 2   |           -0.0099 |        0.0070 | 5/5                      |      0.0415 | 8.61e-06 | 0/5                |
+| VAE + FCM + TF-IDF               | phase 2   |           -0.0505 |      1.29e-04 | 5/5                      |    9.32e-04 |   0.7617 | 2/5                |
+| AE + GMM (argmax)                | control   |           -0.0017 |        1.0000 | 4/5                      |      0.0497 | 6.45e-05 | 0/5                |
+| AE + FCM (argmax)                | control   |          7.66e-04 |        1.0000 | 0/5                      |      0.0522 | 2.12e-05 | 0/5                |
+| VAE + GMM (argmax)               | control   |            0.0012 |        1.0000 | 1/5                      |      0.0527 | 9.93e-05 | 0/5                |
+| VAE + FCM (argmax)               | control   |            0.0016 |        1.0000 | 1/5                      |      0.0531 | 1.08e-04 | 0/5                |
+| Random-edge graph + AE + K-Means | control   |          9.66e-04 |        1.0000 | 3/5                      |      0.0524 | 1.29e-04 | 0/5                |
+| Reference: GHRS with K = 1       | reference |           -0.0515 |      2.07e-06 | 5/5                      |             |          |                    |
 
 ## Summary
 

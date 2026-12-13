@@ -262,12 +262,22 @@ class Experiment:
 
         Both are averaged over ``cfg.svdpp.seeds``. SVD++ always uses the original GHRS
         user features, so every cluster variant is compared on the same baseline.
+
+        With ``ci_source='full'`` (H3) the test ratings leak only into the cluster means:
+        SVD++ is still fitted on the training ratings, and the test ratings in the cluster
+        model get the predictions of that model, which never saw them.
         """
         p = cfg.protocol
         _, ci, ev = self.rating_sources(fold, p)
+        fit_on = ci
+        if p.ci_source == "full":
+            fit_on = self.rating_sources(fold, replace(p, ci_source="train"))[1]
+            if not ci.iloc[:len(fit_on)].reset_index(drop=True).equals(fit_on.reset_index(drop=True)):
+                raise RuntimeError("the cluster-model ratings must start with the training ratings")
         F_t = self.features(fold, replace(cfg.graph, cos_threshold=None, edge_seed=None), p)
         key = _key("svdpp-v1", fold, asdict(cfg.svdpp), hashlib.sha1(np.ascontiguousarray(F_t)).hexdigest(),
-                   _frame_hash(ci, ("UID", "MID", "rate", "time")), _frame_hash(ev, ("UID", "MID", "time")))
+                   _frame_hash(ci, ("UID", "MID", "rate", "time")), _frame_hash(ev, ("UID", "MID", "time")),
+                   *(["fit-on-train"] if p.ci_source == "full" else []))
         path = self.cache / "svdpp" / f"{key}.npz"
         if path.exists():
             with np.load(path) as z:
@@ -275,10 +285,13 @@ class Experiment:
         U = np.zeros((int(self.uids.max()) + 1, F_t.shape[1]), np.float32)
         U[self.uids] = standardize(F_t)
         G = item_features(self.genres, int(max(self.genres.index.max(), ci["MID"].max(), ev["MID"].max())) + 1)
+        unseen = ci.iloc[len(fit_on):]   # empty unless ci_source='full'
         train_pred, eval_pred = [], []
         for s in cfg.svdpp.seeds:
-            eval_pred.append(fit_svdpp(ci, U, G, cfg.svdpp, s).predict(ev))
-            train_pred.append(out_of_fold_predictions(ci, U, G, cfg.svdpp, s))
+            model = fit_svdpp(fit_on, U, G, cfg.svdpp, s)
+            eval_pred.append(model.predict(ev))
+            oof = out_of_fold_predictions(fit_on, U, G, cfg.svdpp, s)
+            train_pred.append(np.concatenate([oof, model.predict(unseen)]) if len(unseen) else oof)
         out = np.mean(train_pred, axis=0), np.mean(eval_pred, axis=0)
         path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_name(f"{path.stem}.{os.getpid()}.tmp.npz")

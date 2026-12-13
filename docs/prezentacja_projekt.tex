@@ -146,7 +146,7 @@
                 \textbf{GHRS} & \textbf{RMSE} & \textbf{Precyzja} & \textbf{Czułość} \\
                 \midrule
                 Wynik z~artykułu & $0{,}887$ & $0{,}771$ & $0{,}799$ \\
-                Nasza reprodukcja & $1{,}076 \pm 0{,}001$ & $0{,}664$ & $0{,}724$ \\
+                Nasza reprodukcja & $1{,}076 \pm 0{,}001$ & $0{,}664$ & $0{,}723$ \\
                 \bottomrule
             \end{tabular}
         \end{center}
@@ -182,7 +182,7 @@
         \small
         \begin{itemize}
             \item $0{,}887$ pojawia się wyłącznie przy wycieku ocen testowych
-                  i~przy $K \approx 22$ zamiast $K = 8$
+                  i~przy $K$ rzędu 20-24 zamiast $K = 8$
             \item Nawet wtedy precyzja i~czułość nie zgadzają się z~artykułem
         \end{itemize}
         \begin{block}{Wniosek}
@@ -363,9 +363,9 @@ pred, tiers = model.predict(test, offset=eval_offset)
         \begin{itemize}
             \item Podział temporalny przewiduje ostatnie 20\% ocen każdego użytkownika
                   z~wcześniejszych, jak w~działającym systemie: błędy rosną, kolejność
-                  modeli się nie zmienia, korekta FCM nadal pomaga ($-0{,}0012$)
-            \item Permutacja ocen testowych zmienia prognozy o~$7 \cdot 10^{-6}$, poniżej
-                  szumu numerycznego; przy celowym wycieku (H3) o~$4{,}1$
+                  modeli prawie się nie zmienia, korekta FCM nadal pomaga ($-0{,}0012$)
+            \item Permutacja ocen testowych zmienia prognozy o~$3 \cdot 10^{-6}$, poniżej
+                  szumu numerycznego; przy celowym wycieku (H3) o~$0{,}36$
         \end{itemize}
     \end{frame}
 

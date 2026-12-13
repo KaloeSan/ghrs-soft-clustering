@@ -1,0 +1,1001 @@
+user_id,item_id,rating,timestamp,user_age,user_gender,user_occupation,movie_title,genres
+196,242,3,881250949,49,M,writer,Kolya (1996),Comedy
+186,302,3,891717742,39,F,executive,L.A. Confidential (1997),Crime|Film-Noir|Mystery|Thriller
+22,377,1,878887116,25,M,writer,Heavyweights (1994),Children's|Comedy
+244,51,2,880606923,28,M,technician,Legends of the Fall (1994),Drama|Romance|War|Western
+166,346,1,886397596,47,M,educator,Jackie Brown (1997),Crime|Drama
+298,474,4,884182806,44,M,executive,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),Sci-Fi|War
+115,265,2,881171488,31,M,engineer,"Hunt for Red October, The (1990)",Action|Thriller
+253,465,5,891628467,26,F,librarian,"Jungle Book, The (1994)",Adventure|Children's|Romance
+305,451,3,886324817,23,M,programmer,Grease (1978),Comedy|Musical|Romance
+6,86,3,883603013,42,M,executive,"Remains of the Day, The (1993)",Drama
+62,257,2,879372434,27,F,administrator,Men in Black (1997),Action|Adventure|Comedy|Sci-Fi
+286,1014,5,879781125,27,M,student,Romy and Michele's High School Reunion (1997),Comedy
+200,222,5,876042340,40,M,programmer,Star Trek: First Contact (1996),Action|Adventure|Sci-Fi
+210,40,3,891035994,39,M,engineer,"To Wong Foo, Thanks for Everything! Julie Newmar (1995)",Comedy
+224,29,3,888104457,31,F,educator,Batman Forever (1995),Action|Adventure|Comedy|Crime
+303,785,3,879485318,19,M,student,Only You (1994),Comedy|Romance
+122,387,5,879270459,32,F,writer,"Age of Innocence, The (1993)",Drama
+194,274,2,879539794,38,M,administrator,Sabrina (1995),Comedy|Romance
+291,1042,4,874834944,19,M,student,Just Cause (1995),Mystery|Thriller
+234,1184,2,892079237,60,M,retired,"Endless Summer 2, The (1994)",Documentary
+119,392,4,886176814,32,M,programmer,"Man Without a Face, The (1993)",Drama
+167,486,4,892738452,37,M,other,Sabrina (1954),Comedy|Romance
+299,144,4,877881320,29,M,doctor,Die Hard (1988),Action|Thriller
+291,118,2,874833878,19,M,student,Twister (1996),Action|Adventure|Thriller
+308,1,4,887736532,60,M,retired,Toy Story (1995),Animation|Children's|Comedy
+95,546,2,879196566,31,M,administrator,Broken Arrow (1996),Action|Thriller
+38,95,5,892430094,28,F,other,Aladdin (1992),Animation|Children's|Comedy|Musical
+102,768,2,883748450,38,M,programmer,Casper (1995),Adventure|Children's
+63,277,4,875747401,31,M,marketing,Restoration (1995),Drama
+160,234,5,876861185,27,M,programmer,Jaws (1975),Action|Horror
+50,246,3,877052329,21,M,writer,Chasing Amy (1997),Drama|Romance
+301,98,4,882075827,24,M,student,"Silence of the Lambs, The (1991)",Drama|Thriller
+225,193,4,879539727,51,F,administrator,"Right Stuff, The (1983)",Drama
+290,88,4,880731963,40,M,engineer,Sleepless in Seattle (1993),Comedy|Romance
+97,194,3,884238860,43,M,artist,"Sting, The (1973)",Comedy|Crime
+157,274,4,886890835,57,M,engineer,Sabrina (1995),Comedy|Romance
+181,1081,1,878962623,26,M,executive,Curdled (1996),Crime
+278,603,5,891295330,37,F,librarian,Rear Window (1954),Mystery|Thriller
+276,796,1,874791932,21,M,student,Speechless (1994),Comedy|Romance
+7,32,4,891350932,57,M,administrator,Crumb (1994),Documentary
+10,16,4,877888877,53,M,lawyer,French Twist (Gazon maudit) (1995),Comedy|Romance
+284,304,4,885329322,40,M,executive,Fly Away Home (1996),Adventure|Children's
+201,979,2,884114233,27,M,writer,"Trigger Effect, The (1996)",Drama|Thriller
+276,564,3,874791805,21,M,student,Tales from the Hood (1995),Comedy|Horror
+287,327,5,875333916,21,M,salesman,Cop Land (1997),Crime|Drama|Mystery
+246,201,5,884921594,19,M,student,Evil Dead II (1987),Action|Adventure|Comedy|Horror
+242,1137,5,879741196,33,M,educator,Beautiful Thing (1996),Drama|Romance
+249,241,5,879641194,25,M,student,"Last of the Mohicans, The (1992)",Action|Romance|War
+99,4,5,886519097,20,M,student,Get Shorty (1995),Action|Comedy|Drama
+178,332,3,882823437,26,M,other,Kiss the Girls (1997),Crime|Drama|Thriller
+251,100,4,886271884,28,M,doctor,Fargo (1996),Crime|Drama|Thriller
+81,432,2,876535131,21,M,student,Fantasia (1940),Animation|Children's|Musical
+260,322,4,890618898,40,F,artist,Murder at 1600 (1997),Mystery|Thriller
+25,181,5,885853415,39,M,engineer,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+59,196,5,888205088,49,M,educator,Dead Poets Society (1989),Drama
+72,679,2,880037164,48,F,administrator,Conan the Barbarian (1981),Action|Adventure
+87,384,4,879877127,47,M,administrator,Naked Gun 33 1/3: The Final Insult (1994),Comedy
+290,143,5,880474293,40,M,engineer,"Sound of Music, The (1965)",Musical
+42,423,5,881107687,30,M,administrator,E.T. the Extra-Terrestrial (1982),Children's|Drama|Fantasy|Sci-Fi
+292,515,4,881103977,35,F,programmer,"Boot, Das (1981)",Action|Drama|War
+115,20,3,881171009,31,M,engineer,Angels and Insects (1995),Drama|Romance
+20,288,1,879667584,42,F,homemaker,Scream (1996),Horror|Thriller
+201,219,4,884112673,27,M,writer,"Nightmare on Elm Street, A (1984)",Horror
+13,526,3,882141053,47,M,educator,Ben-Hur (1959),Action|Adventure|Drama
+246,919,4,884920949,19,M,student,"City of Lost Children, The (1995)",Adventure|Sci-Fi
+138,26,5,879024232,46,M,doctor,"Brothers McMullen, The (1995)",Comedy
+167,232,1,892738341,37,M,other,Young Guns (1988),Action|Comedy|Western
+60,427,5,883326620,50,M,healthcare,To Kill a Mockingbird (1962),Drama
+57,304,5,883698581,16,M,none,Fly Away Home (1996),Adventure|Children's
+223,274,4,891550094,19,F,student,Sabrina (1995),Comedy|Romance
+189,512,4,893277702,32,M,artist,Wings of Desire (1987),Comedy|Drama|Romance
+243,15,3,879987440,33,M,educator,Mr. Holland's Opus (1995),Drama
+92,1049,1,890251826,32,M,entertainment,House Arrest (1996),Comedy
+246,416,3,884923047,19,M,student,Old Yeller (1957),Children's|Drama
+194,165,4,879546723,38,M,administrator,Jean de Florette (1986),Drama
+241,690,2,887249482,26,F,student,Seven Years in Tibet (1997),Drama|War
+178,248,4,882823954,26,M,other,Grosse Pointe Blank (1997),Comedy|Crime
+254,1444,3,886475558,44,M,educator,That Darn Cat! (1965),Children's|Comedy|Mystery
+293,5,3,888906576,24,M,writer,Copycat (1995),Crime|Drama|Thriller
+127,229,5,884364867,33,M,none,Star Trek III: The Search for Spock (1984),Action|Adventure|Sci-Fi
+225,237,5,879539643,51,F,administrator,Jerry Maguire (1996),Drama|Romance
+299,229,3,878192429,29,M,doctor,Star Trek III: The Search for Spock (1984),Action|Adventure|Sci-Fi
+225,480,5,879540748,51,F,administrator,North by Northwest (1959),Comedy|Thriller
+276,54,3,874791025,21,M,student,Outbreak (1995),Action|Drama|Thriller
+291,144,5,874835091,19,M,student,Die Hard (1988),Action|Thriller
+222,366,4,878183381,29,M,programmer,Dangerous Minds (1995),Drama
+267,518,5,878971773,23,M,engineer,Miller's Crossing (1990),Drama
+42,403,3,881108684,30,M,administrator,Batman (1989),Action|Adventure|Crime|Drama
+11,111,4,891903862,39,F,other,"Truth About Cats & Dogs, The (1996)",Comedy|Romance
+95,625,4,888954412,31,M,administrator,"Sword in the Stone, The (1963)",Animation|Children's
+8,338,4,879361873,36,M,administrator,Bean (1997),Comedy
+162,25,4,877635573,25,M,artist,"Birdcage, The (1996)",Comedy
+87,1016,4,879876194,47,M,administrator,Con Air (1997),Action|Adventure|Thriller
+279,154,5,875296291,33,M,programmer,Monty Python's Life of Brian (1979),Comedy
+145,275,2,885557505,31,M,entertainment,Sense and Sensibility (1995),Drama|Romance
+119,1153,5,874781198,32,M,programmer,Backbeat (1993),Drama|Musical
+62,498,4,879373848,27,F,administrator,"African Queen, The (1951)",Action|Adventure|Romance|War
+62,382,3,879375537,27,F,administrator,"Adventures of Priscilla, Queen of the Desert, The (1994)",Comedy|Drama
+28,209,4,881961214,32,M,writer,This Is Spinal Tap (1984),Comedy|Drama|Musical
+135,23,4,879857765,23,M,student,Taxi Driver (1976),Drama|Thriller
+32,294,3,883709863,28,F,student,Liar Liar (1997),Comedy
+90,382,5,891383835,60,M,educator,"Adventures of Priscilla, Queen of the Desert, The (1994)",Comedy|Drama
+286,208,4,877531942,27,M,student,Young Frankenstein (1974),Comedy|Horror
+293,685,3,888905170,24,M,writer,Executive Decision (1996),Action|Thriller
+216,144,4,880234639,22,M,engineer,Die Hard (1988),Action|Thriller
+166,328,5,886397722,47,M,educator,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+250,496,4,878090499,29,M,executive,It's a Wonderful Life (1946),Drama
+271,132,5,885848672,51,M,engineer,"Wizard of Oz, The (1939)",Adventure|Children's|Drama|Musical
+160,174,5,876860807,27,M,programmer,Raiders of the Lost Ark (1981),Action|Adventure
+265,118,4,875320714,26,M,executive,Twister (1996),Action|Adventure|Thriller
+198,498,3,884207492,21,F,student,"African Queen, The (1951)",Action|Adventure|Romance|War
+42,96,5,881107178,30,M,administrator,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+168,151,5,884288058,48,M,other,Willy Wonka and the Chocolate Factory (1971),Adventure|Children's|Comedy
+110,307,4,886987260,19,M,student,"Devil's Advocate, The (1997)",Crime|Horror|Mystery|Thriller
+58,144,4,884304936,27,M,programmer,Die Hard (1988),Action|Thriller
+90,648,4,891384754,60,M,educator,"Quiet Man, The (1952)",Comedy|Romance
+271,346,4,885844430,51,M,engineer,Jackie Brown (1997),Crime|Drama
+62,21,3,879373460,27,F,administrator,Muppet Treasure Island (1996),Action|Adventure|Comedy|Musical|Thriller
+279,832,3,881375854,33,M,programmer,Bogus (1996),Children's|Drama|Fantasy
+237,514,4,879376641,49,M,administrator,Annie Hall (1977),Comedy|Romance
+94,789,4,891720887,26,M,student,Swimming with Sharks (1995),Comedy|Drama
+128,485,3,879966895,24,F,marketing,My Fair Lady (1964),Musical|Romance
+298,317,4,884182806,44,M,executive,In the Name of the Father (1993),Drama
+44,195,5,878347874,26,M,technician,"Terminator, The (1984)",Action|Sci-Fi|Thriller
+264,200,5,886122352,36,F,writer,"Shining, The (1980)",Horror
+194,385,2,879524643,38,M,administrator,True Lies (1994),Action|Adventure|Comedy|Romance
+72,195,5,880037702,48,F,administrator,"Terminator, The (1984)",Action|Sci-Fi|Thriller
+222,750,5,883815120,29,M,programmer,Amistad (1997),Drama
+250,264,3,878089182,29,M,executive,Mimic (1997),Sci-Fi|Thriller
+41,265,3,890687042,33,M,engineer,"Hunt for Red October, The (1990)",Action|Thriller
+224,245,3,888082216,31,F,educator,"Devil's Own, The (1997)",Action|Drama|Thriller|War
+82,135,3,878769629,50,M,programmer,2001: A Space Odyssey (1968),Drama|Mystery|Sci-Fi|Thriller
+262,1147,4,879791710,19,F,student,My Family (1995),Drama
+293,471,3,888904884,24,M,writer,Courage Under Fire (1996),Drama|War
+216,658,3,880245029,22,M,engineer,Pump Up the Volume (1990),Drama
+250,140,3,878092059,29,M,executive,Homeward Bound: The Incredible Journey (1993),Adventure|Children's
+59,23,5,888205300,49,M,educator,Taxi Driver (1976),Drama|Thriller
+286,379,5,877533771,27,M,student,Tales From the Crypt Presents: Demon Knight (1995),Horror
+244,815,4,880605185,28,M,technician,One Fine Day (1996),Drama|Romance
+7,479,4,891352010,57,M,administrator,Vertigo (1958),Mystery|Thriller
+174,368,1,886434402,30,F,administrator,Bio-Dome (1996),Comedy
+87,274,4,879876734,47,M,administrator,Sabrina (1995),Comedy|Romance
+194,1211,2,879551380,38,M,administrator,Blue Sky (1994),Drama|Romance
+82,1134,2,884714402,50,M,programmer,Get on the Bus (1996),Drama
+13,836,2,882139746,47,M,educator,Ninotchka (1939),Comedy|Romance
+13,272,4,884538403,47,M,educator,Good Will Hunting (1997),Drama
+244,756,2,880605157,28,M,technician,Father of the Bride Part II (1995),Comedy
+305,427,5,886323090,23,M,programmer,To Kill a Mockingbird (1962),Drama
+95,787,2,888954930,31,M,administrator,Roommates (1995),Comedy|Drama
+43,14,2,883955745,29,F,librarian,"Postino, Il (1994)",Drama|Romance
+299,955,4,889502823,29,M,doctor,Before Sunrise (1995),Drama|Romance
+57,419,3,883698454,16,M,none,Mary Poppins (1964),Children's|Comedy|Musical
+84,405,3,883452363,32,M,executive,Mission: Impossible (1996),Action|Adventure|Mystery
+269,504,4,891449922,31,F,librarian,Bonnie and Clyde (1967),Crime|Drama
+299,111,3,877878184,29,M,doctor,"Truth About Cats & Dogs, The (1996)",Comedy|Romance
+194,466,4,879525876,38,M,administrator,Red Rock West (1992),Thriller
+160,135,4,876860807,27,M,programmer,2001: A Space Odyssey (1968),Drama|Mystery|Sci-Fi|Thriller
+99,268,3,885678247,20,M,student,Chasing Amy (1997),Drama|Romance
+10,486,4,877886846,53,M,lawyer,Sabrina (1954),Comedy|Romance
+259,117,4,874724988,21,M,student,"Rock, The (1996)",Action|Adventure|Thriller
+85,427,3,879456350,51,M,educator,To Kill a Mockingbird (1962),Drama
+303,919,4,879467295,19,M,student,"City of Lost Children, The (1995)",Adventure|Sci-Fi
+213,273,5,878870987,33,M,executive,Heat (1995),Action|Crime|Thriller
+121,514,3,891387947,54,M,librarian,Annie Hall (1977),Comedy|Romance
+90,98,5,891383204,60,M,educator,"Silence of the Lambs, The (1991)",Drama|Thriller
+49,559,2,888067405,23,F,student,Interview with the Vampire (1994),Drama|Horror
+42,794,3,881108425,30,M,administrator,It Could Happen to You (1994),Drama|Romance
+155,323,2,879371261,32,F,other,Dante's Peak (1997),Action|Thriller
+68,117,4,876973939,19,M,student,"Rock, The (1996)",Action|Adventure|Thriller
+172,177,4,875537965,55,M,marketing,"Good, The Bad and The Ugly, The (1966)",Action|Western
+19,4,4,885412840,40,M,librarian,Get Shorty (1995),Action|Comedy|Drama
+268,231,4,875744136,24,M,engineer,Batman Returns (1992),Action|Adventure|Comedy|Crime
+5,2,3,875636053,33,F,other,GoldenEye (1995),Action|Adventure|Thriller
+305,117,2,886324028,23,M,programmer,"Rock, The (1996)",Action|Adventure|Thriller
+44,294,4,883612356,26,M,technician,Liar Liar (1997),Comedy
+43,137,4,875975656,29,F,librarian,Big Night (1996),Drama
+279,1336,1,875298353,33,M,programmer,Kazaam (1996),Children's|Comedy|Fantasy
+80,466,5,887401701,34,F,administrator,Red Rock West (1992),Thriller
+254,164,4,886472768,44,M,educator,"Abyss, The (1989)",Action|Adventure|Sci-Fi|Thriller
+298,281,3,884183336,44,M,executive,"River Wild, The (1994)",Action|Thriller
+279,1240,1,892174404,33,M,programmer,Ghost in the Shell (Kokaku kidotai) (1995),Animation|Sci-Fi
+66,298,4,883601324,23,M,student,Face/Off (1997),Action|Sci-Fi|Thriller
+18,443,3,880130193,35,F,other,"Birds, The (1963)",Horror
+268,1035,2,875542174,24,M,engineer,Cool Runnings (1993),Comedy
+99,79,4,885680138,20,M,student,"Fugitive, The (1993)",Action|Thriller
+13,98,4,881515011,47,M,educator,"Silence of the Lambs, The (1991)",Drama|Thriller
+26,258,3,891347949,49,M,engineer,Contact (1997),Drama|Sci-Fi
+7,455,4,891353086,57,M,administrator,Jackie Chan's First Strike (1996),Action
+222,755,4,878183481,29,M,programmer,Jumanji (1995),Action|Adventure|Children's|Fantasy|Sci-Fi
+200,673,5,884128554,40,M,programmer,Cape Fear (1962),Film-Noir|Thriller
+119,328,4,876923913,32,M,programmer,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+213,172,5,878955442,33,M,executive,"Empire Strikes Back, The (1980)",Action|Adventure|Drama|Romance|Sci-Fi|War
+276,322,3,874786392,21,M,student,Murder at 1600 (1997),Mystery|Thriller
+94,1217,3,891723086,26,M,student,Assassins (1995),Thriller
+130,379,4,875801662,20,M,none,Tales From the Crypt Presents: Demon Knight (1995),Horror
+38,328,4,892428688,28,F,other,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+160,719,3,876857977,27,M,programmer,Canadian Bacon (1994),Comedy|War
+293,1267,3,888906966,24,M,writer,Clockers (1995),Drama
+26,930,2,891385985,49,M,engineer,Chain Reaction (1996),Action|Adventure|Thriller
+130,216,4,875216545,20,M,none,When Harry Met Sally... (1989),Comedy|Romance
+92,1079,3,886443455,32,M,entertainment,Joe's Apartment (1996),Comedy|Musical
+256,452,4,882164999,35,F,none,Jaws 2 (1978),Action|Horror
+1,61,4,878542420,24,M,technician,Three Colors: White (1994),Drama
+72,48,4,880036718,48,F,administrator,Hoop Dreams (1994),Documentary
+56,755,3,892910207,25,M,librarian,Jumanji (1995),Action|Adventure|Children's|Fantasy|Sci-Fi
+13,360,4,882140926,47,M,educator,Wonderland (1997),Documentary
+15,405,2,879455957,49,F,educator,Mission: Impossible (1996),Action|Adventure|Mystery
+92,77,3,875654637,32,M,entertainment,"Firm, The (1993)",Drama|Thriller
+207,476,2,884386343,39,M,marketing,"First Wives Club, The (1996)",Comedy
+292,174,5,881105481,35,F,programmer,Raiders of the Lost Ark (1981),Action|Adventure
+232,483,5,888549622,45,M,scientist,Casablanca (1942),Drama|Romance|War
+251,748,2,886272175,28,M,doctor,"Saint, The (1997)",Action|Romance|Thriller
+224,26,3,888104153,31,F,educator,"Brothers McMullen, The (1995)",Comedy
+181,220,4,878962392,26,M,executive,"Mirror Has Two Faces, The (1996)",Comedy|Romance
+259,255,4,874724710,21,M,student,My Best Friend's Wedding (1997),Comedy|Romance
+305,471,4,886323648,23,M,programmer,Courage Under Fire (1996),Drama|War
+52,280,3,882922806,18,F,student,Up Close and Personal (1996),Drama|Romance
+161,202,5,891170769,50,M,lawyer,Groundhog Day (1993),Comedy|Romance
+148,408,5,877399018,33,M,engineer,"Close Shave, A (1995)",Animation|Comedy|Thriller
+125,235,2,892838559,30,M,lawyer,Mars Attacks! (1996),Action|Comedy|Sci-Fi|War
+97,228,5,884238860,43,M,artist,Star Trek: The Wrath of Khan (1982),Action|Adventure|Sci-Fi
+58,1098,4,884304936,27,M,programmer,Flirting With Disaster (1996),Comedy
+83,234,4,887665548,40,M,other,Jaws (1975),Action|Horror
+90,347,4,891383319,60,M,educator,Wag the Dog (1997),Comedy|Drama
+272,178,5,879455113,33,M,scientist,12 Angry Men (1957),Drama
+194,181,3,879521396,38,M,administrator,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+125,478,4,879454628,30,M,lawyer,"Philadelphia Story, The (1940)",Comedy|Romance
+110,688,1,886987605,19,M,student,Leave It to Beaver (1997),Comedy
+299,14,4,877877775,29,M,doctor,"Postino, Il (1994)",Drama|Romance
+151,10,5,879524921,38,F,administrator,Richard III (1995),Drama|War
+269,127,4,891446165,31,F,librarian,"Godfather, The (1972)",Action|Crime|Drama
+6,14,5,883599249,42,M,executive,"Postino, Il (1994)",Drama|Romance
+54,106,3,880937882,22,M,executive,Diabolique (1996),Drama|Thriller
+303,69,5,879467542,19,M,student,Forrest Gump (1994),Comedy|Romance|War
+16,944,1,877727122,21,M,entertainment,Renaissance Man (1994),Comedy|Drama|War
+301,790,4,882078621,24,M,student,Tommy Boy (1995),Comedy
+276,1091,3,874793035,21,M,student,Pete's Dragon (1977),Adventure|Animation|Children's|Musical
+305,214,2,886323068,23,M,programmer,Pink Floyd - The Wall (1982),Drama|Musical|War
+194,1028,2,879541148,38,M,administrator,Grumpier Old Men (1995),Comedy|Romance
+91,323,2,891438397,55,M,marketing,Dante's Peak (1997),Action|Thriller
+87,554,4,879875940,47,M,administrator,Waterworld (1995),Action|Adventure
+294,109,4,877819599,34,M,technician,Mystery Science Theater 3000: The Movie (1996),Comedy|Sci-Fi
+286,171,4,877531791,27,M,student,Delicatessen (1991),Comedy|Sci-Fi
+200,318,5,884128458,40,M,programmer,Schindler's List (1993),Drama|War
+229,328,1,891632142,29,F,librarian,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+178,568,4,882826555,26,M,other,Speed (1994),Action|Romance|Thriller
+303,842,2,879484804,19,M,student,Pollyanna (1960),Children's|Comedy|Drama
+62,65,4,879374686,27,F,administrator,What's Eating Gilbert Grape (1993),Comedy|Drama
+207,591,3,876018608,39,M,marketing,Primal Fear (1996),Drama|Thriller
+92,172,4,875653271,32,M,entertainment,"Empire Strikes Back, The (1980)",Action|Adventure|Drama|Romance|Sci-Fi|War
+301,401,4,882078040,24,M,student,"Brady Bunch Movie, The (1995)",Comedy
+36,339,5,882157581,19,F,student,Mad City (1997),Action|Drama
+70,746,3,884150257,27,M,engineer,Real Genius (1985),Comedy
+63,242,3,875747190,31,M,marketing,Kolya (1996),Comedy
+28,201,3,881961671,32,M,writer,Evil Dead II (1987),Action|Adventure|Comedy|Horror
+279,68,4,875307407,33,M,programmer,"Crow, The (1994)",Action|Romance|Thriller
+250,7,4,878089716,29,M,executive,Twelve Monkeys (1995),Drama|Sci-Fi
+14,98,3,890881335,45,M,scientist,"Silence of the Lambs, The (1991)",Drama|Thriller
+299,1018,3,889502324,29,M,doctor,Tie Me Up! Tie Me Down! (1990),Drama
+194,54,3,879525876,38,M,administrator,Outbreak (1995),Action|Drama|Thriller
+303,815,3,879485532,19,M,student,One Fine Day (1996),Drama|Romance
+119,237,5,874775038,32,M,programmer,Jerry Maguire (1996),Drama|Romance
+295,218,5,879966498,31,M,educator,Cape Fear (1991),Thriller
+268,930,2,875742942,24,M,engineer,Chain Reaction (1996),Action|Adventure|Thriller
+268,2,2,875744173,24,M,engineer,GoldenEye (1995),Action|Adventure|Thriller
+66,258,4,883601089,23,M,student,Contact (1997),Drama|Sci-Fi
+233,202,5,879394264,38,M,engineer,Groundhog Day (1993),Comedy|Romance
+83,623,4,880308578,40,M,other,Angels in the Outfield (1994),Children's|Comedy
+214,334,3,891542540,26,F,librarian,U Turn (1997),Action|Crime|Mystery
+192,476,2,881368243,42,M,educator,"First Wives Club, The (1996)",Comedy
+100,344,4,891374868,36,M,executive,"Apostle, The (1997)",Drama
+268,145,1,875744501,24,M,engineer,"Lawnmower Man, The (1992)",Action|Sci-Fi|Thriller
+301,56,4,882076587,24,M,student,Pulp Fiction (1994),Crime|Drama
+307,89,5,879283786,25,M,student,Blade Runner (1982),Film-Noir|Sci-Fi
+234,141,3,892334609,60,M,retired,"20,000 Leagues Under the Sea (1954)",Adventure|Children's|Fantasy|Sci-Fi
+83,576,4,880308755,40,M,other,Cliffhanger (1993),Action|Adventure|Crime
+181,264,2,878961624,26,M,executive,Mimic (1997),Sci-Fi|Thriller
+297,133,4,875240090,29,F,educator,Gone with the Wind (1939),Drama|Romance|War
+38,153,5,892430369,28,F,other,"Fish Called Wanda, A (1988)",Comedy
+7,382,4,891352093,57,M,administrator,"Adventures of Priscilla, Queen of the Desert, The (1994)",Comedy|Drama
+264,813,4,886122952,36,F,writer,"Celluloid Closet, The (1995)",Documentary
+181,872,1,878961814,26,M,executive,Love Jones (1997),Romance
+201,146,1,884140579,27,M,writer,Unhook the Stars (1996),Drama
+85,507,4,879456199,51,M,educator,"Streetcar Named Desire, A (1951)",Drama
+269,367,3,891450023,31,F,librarian,Clueless (1995),Comedy
+59,468,3,888205855,49,M,educator,Rudy (1993),Drama
+286,143,4,889651549,27,M,student,"Sound of Music, The (1965)",Musical
+193,96,1,889124507,29,M,student,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+113,595,5,875936424,47,M,executive,"Fan, The (1996)",Thriller
+292,11,5,881104093,35,F,programmer,Seven (Se7en) (1995),Crime|Thriller
+130,1014,3,876250718,20,M,none,Romy and Michele's High School Reunion (1997),Comedy
+275,98,4,875155140,38,M,engineer,"Silence of the Lambs, The (1991)",Drama|Thriller
+189,520,5,893265380,32,M,artist,"Great Escape, The (1963)",Adventure|War
+219,82,1,889452455,32,M,programmer,Jurassic Park (1993),Action|Adventure|Sci-Fi
+218,209,5,877488546,37,M,administrator,This Is Spinal Tap (1984),Comedy|Drama|Musical
+123,427,3,879873020,48,F,artist,To Kill a Mockingbird (1962),Drama
+119,222,5,874775311,32,M,programmer,Star Trek: First Contact (1996),Action|Adventure|Sci-Fi
+158,177,4,880134407,50,M,educator,"Good, The Bad and The Ugly, The (1966)",Action|Western
+222,118,4,877563802,29,M,programmer,Twister (1996),Action|Adventure|Thriller
+302,322,2,879436875,42,M,educator,Murder at 1600 (1997),Mystery|Thriller
+279,501,3,875308843,33,M,programmer,Dumbo (1941),Animation|Children's|Musical
+301,79,5,882076403,24,M,student,"Fugitive, The (1993)",Action|Thriller
+181,3,2,878963441,26,M,executive,Four Rooms (1995),Thriller
+201,695,1,884140115,27,M,writer,Kicking and Screaming (1995),Comedy|Drama
+13,198,3,881515193,47,M,educator,Nikita (La Femme Nikita) (1990),Thriller
+1,189,3,888732928,24,M,technician,"Grand Day Out, A (1992)",Animation|Comedy
+145,237,5,875270570,31,M,entertainment,Jerry Maguire (1996),Drama|Romance
+23,385,4,874786462,30,F,artist,True Lies (1994),Action|Adventure|Comedy|Romance
+201,767,4,884114505,27,M,writer,"Addiction, The (1995)",Horror
+296,705,5,884197193,43,F,administrator,Singin' in the Rain (1952),Musical|Romance
+42,546,3,881105817,30,M,administrator,Broken Arrow (1996),Action|Thriller
+33,872,3,891964230,23,M,student,Love Jones (1997),Romance
+301,554,3,882078830,24,M,student,Waterworld (1995),Action|Adventure
+16,64,5,877720297,21,M,entertainment,"Shawshank Redemption, The (1994)",Drama
+95,135,3,879197562,31,M,administrator,2001: A Space Odyssey (1968),Drama|Mystery|Sci-Fi|Thriller
+154,357,4,879138713,25,M,student,One Flew Over the Cuckoo's Nest (1975),Drama
+77,484,5,884733766,30,M,technician,"Maltese Falcon, The (1941)",Film-Noir|Mystery
+296,508,5,884196584,43,F,administrator,"People vs. Larry Flynt, The (1996)",Drama
+302,303,2,879436785,42,M,educator,Ulee's Gold (1997),Drama
+244,673,3,880606667,28,M,technician,Cape Fear (1962),Film-Noir|Thriller
+222,77,4,878183616,29,M,programmer,"Firm, The (1993)",Drama|Thriller
+13,215,5,882140588,47,M,educator,Field of Dreams (1989),Drama
+16,705,5,877722736,21,M,entertainment,Singin' in the Rain (1952),Musical|Romance
+270,452,4,876956264,18,F,student,Jaws 2 (1978),Action|Horror
+145,15,2,875270655,31,M,entertainment,Mr. Holland's Opus (1995),Drama
+187,64,5,879465631,26,M,educator,"Shawshank Redemption, The (1994)",Drama
+200,304,5,876041644,40,M,programmer,Fly Away Home (1996),Adventure|Children's
+170,749,5,887646170,53,F,healthcare,"MatchMaker, The (1997)",Comedy|Romance
+101,829,3,877136138,15,M,student,Fled (1996),Action|Adventure
+184,218,3,889909840,37,M,librarian,Cape Fear (1991),Thriller
+128,204,4,879967478,24,F,marketing,Back to the Future (1985),Comedy|Sci-Fi
+181,1295,1,878961781,26,M,executive,Kicked in the Head (1997),Comedy|Drama
+184,153,3,889911285,37,M,librarian,"Fish Called Wanda, A (1988)",Comedy
+1,33,4,878542699,24,M,technician,Desperado (1995),Action|Romance|Thriller
+1,160,4,875072547,24,M,technician,Glengarry Glen Ross (1992),Drama
+184,321,5,889906967,37,M,librarian,Mother (1996),Comedy
+54,595,3,880937813,22,M,executive,"Fan, The (1996)",Thriller
+94,343,4,891725009,26,M,student,Alien: Resurrection (1997),Action|Horror|Sci-Fi
+128,508,4,879967767,24,F,marketing,"People vs. Larry Flynt, The (1996)",Drama
+23,323,2,874784266,30,F,artist,Dante's Peak (1997),Action|Thriller
+301,227,3,882077222,24,M,student,Star Trek VI: The Undiscovered Country (1991),Action|Adventure|Sci-Fi
+301,191,3,882075672,24,M,student,Amadeus (1984),Drama|Mystery
+112,903,1,892440172,30,M,salesman,Afterglow (1997),Drama|Romance
+82,183,3,878769848,50,M,programmer,Alien (1979),Action|Horror|Sci-Fi|Thriller
+222,724,3,878181976,29,M,programmer,Circle of Friends (1995),Drama|Romance
+218,430,3,877488316,37,M,administrator,Duck Soup (1933),Comedy|War
+308,1197,4,887739521,60,M,retired,"Family Thing, A (1996)",Comedy|Drama
+303,134,5,879467959,19,M,student,Citizen Kane (1941),Drama
+133,751,3,890588547,53,M,engineer,Tomorrow Never Dies (1997),Action|Romance|Thriller
+215,212,2,891435680,35,M,programmer,"Unbearable Lightness of Being, The (1988)",Drama
+69,256,5,882126156,24,M,engineer,When the Cats Away (Chacun cherche son chat) (1996),Comedy|Romance
+254,662,4,887347350,44,M,educator,Somewhere in Time (1980),Drama|Romance
+276,2,4,874792436,21,M,student,GoldenEye (1995),Action|Adventure|Thriller
+104,984,1,888442575,27,M,student,Shadow Conspiracy (1997),Thriller
+63,1067,3,875747514,31,M,marketing,Bottle Rocket (1996),Comedy
+267,410,4,878970785,23,M,engineer,Kingpin (1996),Comedy
+13,56,5,881515011,47,M,educator,Pulp Fiction (1994),Crime|Drama
+240,879,3,885775745,23,F,educator,"Peacemaker, The (1997)",Action|Thriller|War
+286,237,2,875806800,27,M,student,Jerry Maguire (1996),Drama|Romance
+294,271,5,889241426,34,M,technician,Starship Troopers (1997),Action|Adventure|Sci-Fi|War
+90,1086,4,891384424,60,M,educator,It's My Party (1995),Drama
+18,26,4,880129731,35,F,other,"Brothers McMullen, The (1995)",Comedy
+92,229,3,875656201,32,M,entertainment,Star Trek III: The Search for Spock (1984),Action|Adventure|Sci-Fi
+308,649,4,887739292,60,M,retired,Once Upon a Time in America (1984),Crime|Drama|Thriller
+144,89,3,888105691,53,M,programmer,Blade Runner (1982),Film-Noir|Sci-Fi
+191,302,4,891560253,33,M,administrator,L.A. Confidential (1997),Crime|Film-Noir|Mystery|Thriller
+59,951,3,888206409,49,M,educator,"Indian in the Cupboard, The (1995)",Adventure|Children's|Fantasy
+200,96,5,884129409,40,M,programmer,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+16,197,5,877726146,21,M,entertainment,"Graduate, The (1967)",Drama|Romance
+61,678,3,892302309,36,M,engineer,Volcano (1997),Drama|Thriller
+271,199,4,885848448,51,M,engineer,"Bridge on the River Kwai, The (1957)",Drama|War
+271,709,3,885849325,51,M,engineer,Strictly Ballroom (1992),Comedy|Romance
+142,169,5,888640356,13,M,other,"Wrong Trousers, The (1993)",Animation|Comedy
+275,597,3,876197678,38,M,engineer,Eraser (1996),Action|Thriller
+222,151,3,878182109,29,M,programmer,Willy Wonka and the Chocolate Factory (1971),Adventure|Children's|Comedy
+87,40,3,879876917,47,M,administrator,"To Wong Foo, Thanks for Everything! Julie Newmar (1995)",Comedy
+207,258,4,877879172,39,M,marketing,Contact (1997),Drama|Sci-Fi
+272,1393,2,879454663,33,M,scientist,Stag (1997),Action|Thriller
+177,333,4,880130397,20,M,programmer,"Game, The (1997)",Mystery|Thriller
+207,1115,2,879664906,39,M,marketing,Twelfth Night (1996),Comedy|Drama|Romance
+299,577,3,889503806,29,M,doctor,Coneheads (1993),Comedy|Sci-Fi
+271,378,4,885849447,51,M,engineer,Miracle on 34th Street (1994),Drama
+305,425,4,886324486,23,M,programmer,Bob Roberts (1992),Comedy
+49,959,2,888068912,23,F,student,Dazed and Confused (1993),Comedy
+94,1224,3,891722802,26,M,student,"Scout, The (1994)",Drama
+130,1017,3,874953895,20,M,none,Trees Lounge (1996),Drama
+10,175,3,877888677,53,M,lawyer,Brazil (1985),Sci-Fi
+203,321,3,880433418,25,F,student,Mother (1996),Comedy
+191,286,4,891560842,33,M,administrator,"English Patient, The (1996)",Drama|Romance|War
+43,323,3,875975110,29,F,librarian,Dante's Peak (1997),Action|Thriller
+21,558,5,874951695,26,M,writer,Heavenly Creatures (1994),Drama|Fantasy|Thriller
+197,96,5,891409839,55,M,technician,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+13,344,2,888073635,47,M,educator,"Apostle, The (1997)",Drama
+194,66,3,879527264,38,M,administrator,While You Were Sleeping (1995),Comedy|Romance
+234,206,4,892334543,60,M,retired,Akira (1988),Adventure|Animation|Sci-Fi|Thriller
+308,402,4,887740700,60,M,retired,Ghost (1990),Comedy|Romance|Thriller
+308,640,4,887737036,60,M,retired,"Cook the Thief His Wife & Her Lover, The (1989)",Drama
+269,522,5,891447773,31,F,librarian,Down by Law (1986),Comedy|Drama
+94,265,4,891721889,26,M,student,"Hunt for Red October, The (1990)",Action|Thriller
+268,62,3,875310824,24,M,engineer,Stargate (1994),Action|Adventure|Sci-Fi
+272,12,5,879455254,33,M,scientist,"Usual Suspects, The (1995)",Crime|Thriller
+121,291,3,891390477,54,M,librarian,Absolute Power (1997),Mystery|Thriller
+296,20,5,884196921,43,F,administrator,Angels and Insects (1995),Drama|Romance
+134,286,3,891732334,31,M,programmer,"English Patient, The (1996)",Drama|Romance|War
+180,462,5,877544218,22,F,administrator,Like Water For Chocolate (Como agua para chocolate) (1992),Drama|Romance
+234,612,3,892079140,60,M,retired,Lost Horizon (1937),Drama
+104,117,2,888465972,27,M,student,"Rock, The (1996)",Action|Adventure|Thriller
+38,758,1,892434626,28,F,other,Lawnmower Man 2: Beyond Cyberspace (1996),Sci-Fi|Thriller
+269,845,1,891456255,31,F,librarian,That Thing You Do! (1996),Comedy
+7,163,4,891353444,57,M,administrator,"Return of the Pink Panther, The (1974)",Comedy
+234,1451,3,892078343,60,M,retired,Foreign Correspondent (1940),Thriller
+275,405,2,876197645,38,M,engineer,Mission: Impossible (1996),Action|Adventure|Mystery
+52,250,3,882922661,18,F,student,"Fifth Element, The (1997)",Action|Sci-Fi
+102,823,3,888801465,38,M,programmer,Mulholland Falls (1996),Crime|Film-Noir|Thriller
+13,186,4,890704999,47,M,educator,"Blues Brothers, The (1980)",Action|Comedy|Musical
+178,731,4,882827532,26,M,other,"Corrina, Corrina (1994)",Comedy|Drama|Romance
+236,71,3,890116671,44,F,writer,"Lion King, The (1994)",Animation|Children's|Musical
+256,781,5,882165296,35,F,none,French Kiss (1995),Comedy|Romance
+263,176,5,891299752,41,M,programmer,Aliens (1986),Action|Sci-Fi|Thriller|War
+244,186,3,880605697,28,M,technician,"Blues Brothers, The (1980)",Action|Comedy|Musical
+279,1181,4,875314001,33,M,programmer,"Low Down Dirty Shame, A (1994)",Action|Comedy
+43,815,4,883956189,29,F,librarian,One Fine Day (1996),Drama|Romance
+83,78,2,880309089,40,M,other,Free Willy (1993),Adventure|Children's|Drama
+151,197,5,879528710,38,F,administrator,"Graduate, The (1967)",Drama|Romance
+254,436,2,886474216,44,M,educator,"American Werewolf in London, An (1981)",Horror
+109,631,3,880579371,29,M,other,"Crying Game, The (1992)",Action|Drama|Romance|War
+297,716,3,875239422,29,F,educator,Home for the Holidays (1995),Drama|Romance
+249,188,4,879641067,25,M,student,Full Metal Jacket (1987),Action|Drama|War
+144,699,4,888106106,53,M,programmer,Little Women (1994),Drama
+301,604,4,882075994,24,M,student,It Happened One Night (1934),Comedy
+64,392,3,889737542,32,M,educator,"Man Without a Face, The (1993)",Drama
+92,501,2,875653665,32,M,entertainment,Dumbo (1941),Animation|Children's|Musical
+222,97,4,878181739,29,M,programmer,Dances with Wolves (1990),Adventure|Drama|Western
+268,436,3,875310745,24,M,engineer,"American Werewolf in London, An (1981)",Horror
+293,135,5,888905550,24,M,writer,2001: A Space Odyssey (1968),Drama|Mystery|Sci-Fi|Thriller
+213,173,5,878955442,33,M,executive,"Princess Bride, The (1987)",Action|Adventure|Comedy|Romance
+160,460,2,876861185,27,M,programmer,"Crossing Guard, The (1995)",Drama
+13,498,4,882139901,47,M,educator,"African Queen, The (1951)",Action|Adventure|Romance|War
+59,715,5,888205921,49,M,educator,To Die For (1995),Comedy|Drama
+5,17,4,875636198,33,F,other,From Dusk Till Dawn (1996),Action|Comedy|Crime|Horror|Thriller
+125,163,5,879454956,30,M,lawyer,"Return of the Pink Panther, The (1974)",Comedy
+174,315,5,886432749,30,F,administrator,Apt Pupil (1998),Drama|Thriller
+114,505,3,881260203,27,M,programmer,Dial M for Murder (1954),Mystery|Thriller
+213,515,4,878870518,33,M,executive,"Boot, Das (1981)",Action|Drama|War
+23,196,2,874786926,30,F,artist,Dead Poets Society (1989),Drama
+128,15,4,879968827,24,F,marketing,Mr. Holland's Opus (1995),Drama
+239,56,4,889179478,39,M,artist,Pulp Fiction (1994),Crime|Drama
+181,279,1,878962955,26,M,executive,Once Upon a Time... When We Were Colored (1995),Drama
+291,80,4,875086354,19,M,student,Hot Shots! Part Deux (1993),Action|Comedy|War
+250,238,4,878089963,29,M,executive,Raising Arizona (1987),Comedy
+201,649,3,884114275,27,M,writer,Once Upon a Time in America (1984),Crime|Drama|Thriller
+60,60,5,883327734,50,M,healthcare,Three Colors: Blue (1993),Drama
+181,325,2,878961814,26,M,executive,Crash (1996),Drama|Thriller
+119,407,3,887038665,32,M,programmer,Spy Hard (1996),Comedy
+287,1,5,875334088,21,M,salesman,Toy Story (1995),Animation|Children's|Comedy
+216,228,3,880245642,22,M,engineer,Star Trek: The Wrath of Khan (1982),Action|Adventure|Sci-Fi
+216,531,4,880233810,22,M,engineer,Shine (1996),Drama|Romance
+203,471,4,880434463,25,F,student,Courage Under Fire (1996),Drama|War
+92,587,3,875660408,32,M,entertainment,"Hour of the Pig, The (1993)",Drama|Mystery
+13,892,3,882774224,47,M,educator,Flubber (1997),Children's|Comedy|Fantasy
+213,176,4,878956338,33,M,executive,Aliens (1986),Action|Sci-Fi|Thriller|War
+286,288,5,875806672,27,M,student,Scream (1996),Horror|Thriller
+117,1047,2,881009697,20,M,student,Multiplicity (1996),Comedy
+99,111,1,885678886,20,M,student,"Truth About Cats & Dogs, The (1996)",Comedy|Romance
+11,558,3,891904214,39,F,other,Heavenly Creatures (1994),Drama|Fantasy|Thriller
+65,47,2,879216672,51,F,educator,Ed Wood (1994),Comedy|Drama
+295,194,4,879517412,31,M,educator,"Sting, The (1973)",Comedy|Crime
+269,217,2,891451610,31,F,librarian,Bram Stoker's Dracula (1992),Horror|Romance
+85,259,2,881705026,51,M,educator,George of the Jungle (1997),Children's|Comedy
+250,596,5,878089921,29,M,executive,"Hunchback of Notre Dame, The (1996)",Animation|Children's|Musical
+137,144,5,881433689,50,M,educator,Die Hard (1988),Action|Thriller
+201,960,2,884112077,27,M,writer,Naked (1993),Drama
+257,137,4,882049932,17,M,student,Big Night (1996),Drama
+111,328,4,891679939,57,M,engineer,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+91,480,4,891438875,55,M,marketing,North by Northwest (1959),Comedy|Thriller
+215,211,4,891436202,35,M,programmer,M*A*S*H (1970),Comedy|War
+181,938,1,878961586,26,M,executive,"Smile Like Yours, A (1997)",Comedy|Romance
+189,1060,5,893264301,32,M,artist,"Adventures of Pinocchio, The (1996)",Adventure|Children's
+1,20,4,887431883,24,M,technician,Angels and Insects (1995),Drama|Romance
+303,404,4,879468375,19,M,student,Pinocchio (1940),Animation|Children's
+299,305,3,879737314,29,M,doctor,"Ice Storm, The (1997)",Drama
+187,210,4,879465242,26,M,educator,Indiana Jones and the Last Crusade (1989),Action|Adventure
+222,278,2,877563913,29,M,programmer,Bed of Roses (1996),Drama|Romance
+214,568,4,892668197,26,F,librarian,Speed (1994),Action|Romance|Thriller
+293,770,3,888906655,24,M,writer,Devil in a Blue Dress (1995),Crime|Film-Noir|Mystery|Thriller
+285,191,4,890595859,25,M,programmer,Amadeus (1984),Drama|Mystery
+303,252,3,879544791,19,M,student,"Lost World: Jurassic Park, The (1997)",Action|Adventure|Sci-Fi|Thriller
+96,156,4,884402860,25,F,artist,Reservoir Dogs (1992),Crime|Thriller
+72,1110,3,880037334,48,F,administrator,Tank Girl (1995),Action|Comedy|Musical|Sci-Fi
+115,1067,4,881171009,31,M,engineer,Bottle Rocket (1996),Comedy
+7,430,3,891352178,57,M,administrator,Duck Soup (1933),Comedy|War
+116,350,3,886977926,40,M,healthcare,Fallen (1998),Action|Mystery|Thriller
+73,480,4,888625753,24,M,student,North by Northwest (1959),Comedy|Thriller
+269,246,5,891457067,31,F,librarian,Chasing Amy (1997),Drama|Romance
+263,419,5,891299514,41,M,programmer,Mary Poppins (1964),Children's|Comedy|Musical
+70,431,3,884150257,27,M,engineer,Highlander (1986),Action|Adventure
+221,475,4,875244204,19,M,student,Trainspotting (1996),Drama
+72,182,5,880036515,48,F,administrator,GoodFellas (1990),Crime|Drama
+25,357,4,885852757,39,M,engineer,One Flew Over the Cuckoo's Nest (1975),Drama
+290,50,5,880473582,40,M,engineer,Star Wars (1977),Action|Adventure|Romance|Sci-Fi|War
+189,526,4,893266205,32,M,artist,Ben-Hur (1959),Action|Adventure|Drama
+299,303,3,877618584,29,M,doctor,Ulee's Gold (1997),Drama
+264,294,3,886121516,36,F,writer,Liar Liar (1997),Comedy
+200,365,5,884129962,40,M,programmer,Powder (1995),Drama
+187,135,4,879465653,26,M,educator,2001: A Space Odyssey (1968),Drama|Mystery|Sci-Fi|Thriller
+184,187,4,889909024,37,M,librarian,"Godfather: Part II, The (1974)",Action|Crime|Drama
+63,289,2,875746985,31,M,marketing,Evita (1996),Drama|Musical
+13,229,4,882397650,47,M,educator,Star Trek III: The Search for Spock (1984),Action|Adventure|Sci-Fi
+298,486,3,884183063,44,M,executive,Sabrina (1954),Comedy|Romance
+235,185,4,889655435,37,M,educator,Psycho (1960),Horror|Romance|Thriller
+62,712,4,879376178,27,F,administrator,Tin Men (1987),Comedy|Drama
+246,94,2,884923505,19,M,student,Home Alone (1990),Children's|Comedy
+54,742,5,880934806,22,M,executive,Ransom (1996),Drama|Thriller
+63,762,3,875747688,31,M,marketing,Beautiful Girls (1996),Drama
+11,732,3,891904596,39,F,other,Dave (1993),Comedy|Romance
+92,168,4,875653723,32,M,entertainment,Monty Python and the Holy Grail (1974),Comedy
+8,550,3,879362356,36,M,administrator,Die Hard: With a Vengeance (1995),Action|Thriller
+307,174,4,879283480,25,M,student,Raiders of the Lost Ark (1981),Action|Adventure
+303,200,4,879468459,19,M,student,"Shining, The (1980)",Horror
+256,849,2,882164603,35,F,none,Days of Thunder (1990),Action|Romance
+72,54,3,880036854,48,F,administrator,Outbreak (1995),Action|Drama|Thriller
+164,406,2,889402389,47,M,healthcare,Thinner (1996),Horror|Thriller
+117,150,4,880125101,20,M,student,Swingers (1996),Comedy|Drama
+224,77,4,888103872,31,F,educator,"Firm, The (1993)",Drama|Thriller
+193,869,3,889127811,29,M,student,Fools Rush In (1997),Comedy|Romance
+94,184,2,891720862,26,M,student,Army of Darkness (1993),Action|Adventure|Comedy|Horror|Sci-Fi
+281,338,2,881200457,15,F,student,Bean (1997),Comedy
+130,109,3,874953794,20,M,none,Mystery Science Theater 3000: The Movie (1996),Comedy|Sci-Fi
+128,371,1,879966954,24,F,marketing,"Bridges of Madison County, The (1995)",Drama|Romance
+94,720,1,891723593,26,M,student,First Knight (1995),Action|Adventure|Drama|Romance
+182,845,3,885613067,36,M,programmer,That Thing You Do! (1996),Comedy
+129,873,1,883245452,36,F,marketing,Picture Perfect (1997),Comedy|Romance
+254,229,4,886474580,44,M,educator,Star Trek III: The Search for Spock (1984),Action|Adventure|Sci-Fi
+64,381,4,879365491,32,M,educator,Muriel's Wedding (1994),Comedy|Romance
+151,176,2,879524293,38,F,administrator,Aliens (1986),Action|Sci-Fi|Thriller|War
+45,25,4,881014015,29,M,programmer,"Birdcage, The (1996)",Comedy
+193,879,3,889123257,29,M,student,"Peacemaker, The (1997)",Action|Thriller|War
+276,922,4,889174849,21,M,student,Dead Man (1995),Western
+276,57,3,874787526,21,M,student,Priest (1994),Drama
+234,187,4,892079140,60,M,retired,"Godfather: Part II, The (1974)",Action|Crime|Drama
+181,306,1,878962006,26,M,executive,"Mrs. Brown (Her Majesty, Mrs. Brown) (1997)",Drama|Romance
+21,370,1,874951293,26,M,writer,Mary Reilly (1996),Drama|Thriller
+293,249,3,888905229,24,M,writer,Austin Powers: International Man of Mystery (1997),Comedy
+264,721,5,886123656,36,F,writer,Mallrats (1995),Comedy
+10,611,5,877886722,53,M,lawyer,Laura (1944),Crime|Film-Noir|Mystery
+197,346,3,891409070,55,M,technician,Jackie Brown (1997),Crime|Drama
+276,142,3,874792945,21,M,student,Bedknobs and Broomsticks (1971),Adventure|Children's|Musical
+308,427,4,887736584,60,M,retired,To Kill a Mockingbird (1962),Drama
+221,943,4,875246759,19,M,student,Killing Zoe (1994),Thriller
+131,126,4,883681514,59,F,administrator,"Spitfire Grill, The (1996)",Drama
+268,824,2,876518557,24,M,engineer,"Great White Hype, The (1996)",Comedy
+109,8,3,880572642,29,M,other,Babe (1995),Children's|Comedy|Drama
+198,58,3,884208173,21,F,student,Quiz Show (1994),Drama
+230,680,4,880484286,28,F,student,Kull the Conqueror (1997),Action|Adventure
+181,741,1,878962918,26,M,executive,"Last Supper, The (1995)",Drama|Thriller
+192,1061,4,881368891,42,M,educator,"Evening Star, The (1996)",Comedy|Drama
+234,448,3,892335501,60,M,retired,"Omen, The (1976)",Horror
+90,900,4,891382309,60,M,educator,Kundun (1997),Drama
+193,941,4,889124890,29,M,student,With Honors (1994),Comedy|Drama
+128,603,5,879966839,24,F,marketing,Rear Window (1954),Mystery|Thriller
+126,905,2,887855283,28,F,lawyer,Great Expectations (1998),Drama|Romance
+244,265,4,880606634,28,M,technician,"Hunt for Red October, The (1990)",Action|Thriller
+90,289,3,891382310,60,M,educator,Evita (1996),Drama|Musical
+157,25,3,886890787,57,M,engineer,"Birdcage, The (1996)",Comedy
+305,71,3,886323684,23,M,programmer,"Lion King, The (1994)",Animation|Children's|Musical
+119,382,5,874781742,32,M,programmer,"Adventures of Priscilla, Queen of the Desert, The (1994)",Comedy|Drama
+21,222,2,874951382,26,M,writer,Star Trek: First Contact (1996),Action|Adventure|Sci-Fi
+231,181,4,888605273,48,M,librarian,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+280,508,3,891700453,30,F,librarian,"People vs. Larry Flynt, The (1996)",Drama
+288,132,3,886374129,34,M,marketing,"Wizard of Oz, The (1939)",Adventure|Children's|Drama|Musical
+279,1497,2,890780576,33,M,programmer,"Line King: Al Hirschfeld, The (1996)",Documentary
+301,33,4,882078228,24,M,student,Desperado (1995),Action|Romance|Thriller
+72,699,3,880036783,48,F,administrator,Little Women (1994),Drama
+90,259,2,891382392,60,M,educator,George of the Jungle (1997),Children's|Comedy
+308,55,3,887738760,60,M,retired,"Professional, The (1994)",Crime|Drama|Romance|Thriller
+59,742,3,888203053,49,M,educator,Ransom (1996),Drama|Thriller
+94,744,4,891721462,26,M,student,Michael Collins (1996),Drama|War
+130,642,4,875216933,20,M,none,"Grifters, The (1990)",Crime|Drama|Film-Noir
+26,1015,3,891352136,49,M,engineer,Shiloh (1997),Children's|Drama
+56,121,5,892679480,25,M,librarian,Independence Day (ID4) (1996),Action|Sci-Fi|War
+82,508,2,884714249,50,M,programmer,"People vs. Larry Flynt, The (1996)",Drama
+62,12,4,879373613,27,F,administrator,"Usual Suspects, The (1995)",Crime|Thriller
+276,40,3,874791871,21,M,student,"To Wong Foo, Thanks for Everything! Julie Newmar (1995)",Comedy
+181,1015,1,878963121,26,M,executive,Shiloh (1997),Children's|Drama
+152,301,3,880147407,33,F,educator,In & Out (1997),Comedy
+178,845,4,882824291,26,M,other,That Thing You Do! (1996),Comedy
+217,597,4,889070087,22,M,other,Eraser (1996),Action|Thriller
+79,303,4,891271203,39,F,administrator,Ulee's Gold (1997),Drama
+138,484,4,879024127,46,M,doctor,"Maltese Falcon, The (1941)",Film-Noir|Mystery
+308,81,5,887737293,60,M,retired,"Hudsucker Proxy, The (1994)",Comedy|Romance
+75,284,2,884050393,24,M,entertainment,Tin Cup (1996),Comedy|Romance
+269,198,4,891447062,31,F,librarian,Nikita (La Femme Nikita) (1990),Thriller
+307,94,3,877122695,25,M,student,Home Alone (1990),Children's|Comedy
+222,781,3,881059677,29,M,programmer,French Kiss (1995),Comedy|Romance
+121,740,3,891390544,54,M,librarian,Jane Eyre (1996),Drama|Romance
+269,22,1,891448072,31,F,librarian,Braveheart (1995),Action|Drama|War
+13,864,4,882141924,47,M,educator,My Fellow Americans (1996),Comedy
+230,742,5,880485043,28,F,student,Ransom (1996),Drama|Thriller
+269,507,4,891448800,31,F,librarian,"Streetcar Named Desire, A (1951)",Drama
+239,1099,5,889179253,39,M,artist,"Red Firecracker, Green Firecracker (1994)",Drama
+245,1028,5,888513447,22,M,student,Grumpier Old Men (1995),Comedy|Romance
+56,546,3,892679460,25,M,librarian,Broken Arrow (1996),Action|Thriller
+295,961,5,879519556,31,M,educator,Orlando (1993),Drama
+271,1028,2,885848102,51,M,engineer,Grumpier Old Men (1995),Comedy|Romance
+222,812,2,881059117,29,M,programmer,Andre (1994),Adventure|Children's
+69,240,3,882126156,24,M,engineer,Beavis and Butt-head Do America (1996),Animation|Comedy
+10,7,4,877892210,53,M,lawyer,Twelve Monkeys (1995),Drama|Sci-Fi
+22,376,3,878887112,25,M,writer,Houseguest (1994),Comedy
+294,931,3,889242857,34,M,technician,"Island of Dr. Moreau, The (1996)",Sci-Fi|Thriller
+82,717,1,884714492,50,M,programmer,"Juror, The (1996)",Drama|Thriller
+279,399,4,875313859,33,M,programmer,"Three Musketeers, The (1993)",Action|Adventure|Comedy
+269,234,1,891449406,31,F,librarian,Jaws (1975),Action|Horror
+6,98,5,883600680,42,M,executive,"Silence of the Lambs, The (1991)",Drama|Thriller
+243,1039,4,879988184,33,M,educator,Hamlet (1996),Drama
+298,181,4,884125629,44,M,executive,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+282,325,1,881703044,22,M,administrator,Crash (1996),Drama|Thriller
+78,323,1,879633567,26,M,administrator,Dante's Peak (1997),Action|Thriller
+118,200,5,875384647,21,M,administrator,"Shining, The (1980)",Horror
+283,1114,5,879297545,28,M,programmer,Faithful (1996),Comedy
+171,292,4,891034835,48,F,educator,Rosewood (1997),Drama
+70,217,4,884151119,27,M,engineer,Bram Stoker's Dracula (1992),Horror|Romance
+10,100,5,877891747,53,M,lawyer,Fargo (1996),Crime|Drama|Thriller
+245,181,4,888513664,22,M,student,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+107,333,3,891264267,39,M,scientist,"Game, The (1997)",Mystery|Thriller
+246,561,1,884923445,19,M,student,Mary Shelley's Frankenstein (1994),Drama|Horror
+13,901,1,883670672,47,M,educator,Mr. Magoo (1997),Comedy
+276,70,4,874790826,21,M,student,Four Weddings and a Funeral (1994),Comedy|Romance
+244,17,2,880607205,28,M,technician,From Dusk Till Dawn (1996),Action|Comedy|Crime|Horror|Thriller
+189,56,5,893265263,32,M,artist,Pulp Fiction (1994),Crime|Drama
+226,242,5,883888671,28,M,student,Kolya (1996),Comedy
+62,1016,4,879373008,27,F,administrator,Con Air (1997),Action|Adventure|Thriller
+276,417,4,874792907,21,M,student,"Parent Trap, The (1961)",Children's|Drama
+214,478,4,891544052,26,F,librarian,"Philadelphia Story, The (1940)",Comedy|Romance
+306,235,4,876504354,45,M,other,Mars Attacks! (1996),Action|Comedy|Sci-Fi|War
+222,26,3,878183043,29,M,programmer,"Brothers McMullen, The (1995)",Comedy
+280,631,5,891700751,30,F,librarian,"Crying Game, The (1992)",Action|Drama|Romance|War
+60,430,5,883326122,50,M,healthcare,Duck Soup (1933),Comedy|War
+56,71,4,892683275,25,M,librarian,"Lion King, The (1994)",Animation|Children's|Musical
+42,274,5,881105817,30,M,administrator,Sabrina (1995),Comedy|Romance
+1,202,5,875072442,24,M,technician,Groundhog Day (1993),Comedy|Romance
+13,809,4,882397582,47,M,educator,Rising Sun (1993),Action|Drama|Mystery
+173,289,4,877556988,56,M,other,Evita (1996),Drama|Musical
+15,749,1,879455311,49,F,educator,"MatchMaker, The (1997)",Comedy|Romance
+185,23,4,883524249,53,F,librarian,Taxi Driver (1976),Drama|Thriller
+280,540,3,891702304,30,F,librarian,Money Train (1995),Action
+244,381,4,880604077,28,M,technician,Muriel's Wedding (1994),Comedy|Romance
+150,293,4,878746946,20,F,artist,Donnie Brasco (1997),Crime|Drama
+7,497,4,891352134,57,M,administrator,Bringing Up Baby (1938),Comedy
+178,317,4,882826915,26,M,other,In the Name of the Father (1993),Drama
+178,742,3,882823833,26,M,other,Ransom (1996),Drama|Thriller
+95,1217,3,880572658,31,M,administrator,Assassins (1995),Thriller
+234,1462,3,892333865,60,M,retired,"Thieves (Voleurs, Les) (1996)",Crime|Drama|Romance
+97,222,5,884238887,43,M,artist,Star Trek: First Contact (1996),Action|Adventure|Sci-Fi
+109,127,2,880563471,29,M,other,"Godfather, The (1972)",Action|Crime|Drama
+117,268,5,880124306,20,M,student,Chasing Amy (1997),Drama|Romance
+269,705,2,891448850,31,F,librarian,Singin' in the Rain (1952),Musical|Romance
+130,1246,3,876252497,20,M,none,Bushwhacked (1995),Comedy
+264,655,4,886123530,36,F,writer,Stand by Me (1986),Adventure|Comedy|Drama
+207,13,3,875506839,39,M,marketing,Mighty Aphrodite (1995),Comedy
+42,588,5,881108147,30,M,administrator,Beauty and the Beast (1991),Animation|Children's|Musical
+246,409,2,884923372,19,M,student,Jack (1996),Comedy|Drama
+87,367,4,879876702,47,M,administrator,Clueless (1995),Comedy
+101,304,3,877135677,15,M,student,Fly Away Home (1996),Adventure|Children's
+256,127,4,882164406,35,F,none,"Godfather, The (1972)",Action|Crime|Drama
+92,794,3,875654798,32,M,entertainment,It Could Happen to You (1994),Drama|Romance
+181,762,2,878963418,26,M,executive,Beautiful Girls (1996),Drama
+213,235,1,878955115,33,M,executive,Mars Attacks! (1996),Action|Comedy|Sci-Fi|War
+92,739,2,876175582,32,M,entertainment,Pretty Woman (1990),Comedy|Romance
+292,661,5,881105561,35,F,programmer,High Noon (1952),Western
+246,665,4,884922831,19,M,student,Alien 3 (1992),Action|Horror|Sci-Fi|Thriller
+274,845,5,878945579,20,F,student,That Thing You Do! (1996),Comedy
+188,692,5,875072583,42,M,student,"American President, The (1995)",Comedy|Drama|Romance
+18,86,4,880129731,35,F,other,"Remains of the Day, The (1993)",Drama
+5,439,1,878844423,33,F,other,Amityville: A New Generation (1993),Horror
+236,632,3,890116254,44,F,writer,Sophie's Choice (1982),Drama
+193,407,4,889127921,29,M,student,Spy Hard (1996),Comedy
+144,709,4,888105940,53,M,programmer,Strictly Ballroom (1992),Comedy|Romance
+90,1198,5,891383866,60,M,educator,Purple Noon (1960),Crime|Thriller
+48,609,4,879434819,45,M,administrator,Father of the Bride (1950),Comedy
+5,225,2,875635723,33,F,other,101 Dalmatians (1996),Children's|Comedy
+22,128,5,878887983,25,M,writer,Supercop (1992),Action|Thriller
+311,432,4,884365485,32,M,technician,Fantasia (1940),Animation|Children's|Musical
+8,22,5,879362183,36,M,administrator,Braveheart (1995),Action|Drama|War
+276,188,4,874792547,21,M,student,Full Metal Jacket (1987),Action|Drama|War
+222,173,5,878183043,29,M,programmer,"Princess Bride, The (1987)",Action|Adventure|Comedy|Romance
+72,866,4,880035887,48,F,administrator,Michael (1996),Comedy|Romance
+299,134,4,878192311,29,M,doctor,Citizen Kane (1941),Drama
+1,171,5,889751711,24,M,technician,Delicatessen (1991),Comedy|Sci-Fi
+308,295,3,887741461,60,M,retired,Breakdown (1997),Action|Thriller
+165,216,4,879525778,20,F,other,When Harry Met Sally... (1989),Comedy|Romance
+222,49,3,878183512,29,M,programmer,I.Q. (1994),Comedy|Romance
+181,121,4,878962623,26,M,executive,Independence Day (ID4) (1996),Action|Sci-Fi|War
+200,11,5,884129542,40,M,programmer,Seven (Se7en) (1995),Crime|Thriller
+234,626,4,892336358,60,M,retired,So Dear to My Heart (1949),Children's|Drama
+244,707,4,880606243,28,M,technician,Enchanted April (1991),Drama
+90,25,5,891384789,60,M,educator,"Birdcage, The (1996)",Comedy
+208,216,5,883108324,43,M,engineer,When Harry Met Sally... (1989),Comedy|Romance
+263,96,4,891298336,41,M,programmer,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+134,323,4,891732335,31,M,programmer,Dante's Peak (1997),Action|Thriller
+279,586,4,892864663,33,M,programmer,Terminal Velocity (1994),Action
+2,292,4,888550774,53,F,other,Rosewood (1997),Drama
+288,593,2,886892127,34,M,marketing,Stalingrad (1993),War
+49,302,4,888065432,23,F,student,L.A. Confidential (1997),Crime|Film-Noir|Mystery|Thriller
+286,153,5,877531406,27,M,student,"Fish Called Wanda, A (1988)",Comedy
+205,304,3,888284313,47,M,lawyer,Fly Away Home (1996),Adventure|Children's
+22,80,4,878887227,25,M,writer,Hot Shots! Part Deux (1993),Action|Comedy|War
+234,318,4,892078890,60,M,retired,Schindler's List (1993),Drama|War
+223,328,3,891548959,19,F,student,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+15,25,3,879456204,49,F,educator,"Birdcage, The (1996)",Comedy
+268,147,4,876514002,24,M,engineer,"Long Kiss Goodnight, The (1996)",Action|Thriller
+94,1220,3,891722678,26,M,student,Higher Learning (1995),Drama
+274,405,4,878945840,20,F,student,Mission: Impossible (1996),Action|Adventure|Mystery
+7,492,5,891352010,57,M,administrator,East of Eden (1955),Drama
+268,217,2,875744501,24,M,engineer,Bram Stoker's Dracula (1992),Horror|Romance
+16,55,5,877717956,21,M,entertainment,"Professional, The (1994)",Crime|Drama|Romance|Thriller
+164,620,3,889402298,47,M,healthcare,"Chamber, The (1996)",Drama
+290,161,4,880474293,40,M,engineer,Top Gun (1986),Action|Romance
+92,515,4,875640800,32,M,entertainment,"Boot, Das (1981)",Action|Drama|War
+239,1070,5,889179032,39,M,artist,Living in Oblivion (1995),Comedy
+56,449,5,892679308,25,M,librarian,Star Trek: The Motion Picture (1979),Action|Adventure|Sci-Fi
+248,234,4,884534968,25,M,student,Jaws (1975),Action|Horror
+234,10,3,891227851,60,M,retired,Richard III (1995),Drama|War
+280,1049,2,891702486,30,F,librarian,House Arrest (1996),Comedy
+308,187,5,887738760,60,M,retired,"Godfather: Part II, The (1974)",Action|Crime|Drama
+276,64,5,874787441,21,M,student,"Shawshank Redemption, The (1994)",Drama
+192,948,3,881368302,42,M,educator,Booty Call (1997),Comedy|Romance
+122,509,4,879270511,32,F,writer,My Left Foot (1989),Drama
+85,588,3,880838306,51,M,educator,Beauty and the Beast (1991),Animation|Children's|Musical
+262,931,2,879790874,19,F,student,"Island of Dr. Moreau, The (1996)",Sci-Fi|Thriller
+201,272,3,886013700,27,M,writer,Good Will Hunting (1997),Drama
+181,870,2,878962623,26,M,executive,Touch (1997),Romance
+295,739,4,879518319,31,M,educator,Pretty Woman (1990),Comedy|Romance
+263,568,4,891299387,41,M,programmer,Speed (1994),Action|Romance|Thriller
+295,39,4,879518279,31,M,educator,Strange Days (1995),Action|Crime|Sci-Fi
+201,1100,4,884112800,27,M,writer,What Happened Was... (1994),Comedy|Drama|Romance
+93,820,3,888705966,48,M,executive,Space Jam (1996),Adventure|Animation|Children's|Comedy|Fantasy
+159,1028,5,880557539,23,F,student,Grumpier Old Men (1995),Comedy|Romance
+158,665,2,880134532,50,M,educator,Alien 3 (1992),Action|Horror|Sci-Fi|Thriller
+293,423,3,888906070,24,M,writer,E.T. the Extra-Terrestrial (1982),Children's|Drama|Fantasy|Sci-Fi
+82,597,3,878768882,50,M,programmer,Eraser (1996),Action|Thriller
+276,181,5,874786488,21,M,student,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+13,823,5,882397833,47,M,educator,Mulholland Falls (1996),Crime|Film-Noir|Thriller
+217,2,3,889069782,22,M,other,GoldenEye (1995),Action|Adventure|Thriller
+83,660,4,880308256,40,M,other,Fried Green Tomatoes (1991),Drama
+189,20,5,893264466,32,M,artist,Angels and Insects (1995),Drama|Romance
+222,796,4,878183684,29,M,programmer,Speechless (1994),Comedy|Romance
+146,1022,5,891458193,45,M,artist,"Fast, Cheap & Out of Control (1997)",Documentary
+267,121,3,878970681,23,M,engineer,Independence Day (ID4) (1996),Action|Sci-Fi|War
+126,294,3,887855087,28,F,lawyer,Liar Liar (1997),Comedy
+181,1060,1,878962675,26,M,executive,"Adventures of Pinocchio, The (1996)",Adventure|Children's
+125,80,4,892838865,30,M,lawyer,Hot Shots! Part Deux (1993),Action|Comedy|War
+43,120,4,884029430,29,F,librarian,Striptease (1996),Comedy|Crime
+13,780,1,882142057,47,M,educator,Dumb & Dumber (1994),Comedy
+253,259,2,891628883,26,F,librarian,George of the Jungle (1997),Children's|Comedy
+42,44,3,881108548,30,M,administrator,Dolores Claiborne (1994),Drama|Thriller
+77,518,4,884753202,30,M,technician,Miller's Crossing (1990),Drama
+291,686,5,874835165,19,M,student,"Perfect World, A (1993)",Action|Drama
+268,21,3,875742822,24,M,engineer,Muppet Treasure Island (1996),Action|Adventure|Comedy|Musical|Thriller
+262,28,3,879792220,19,F,student,Apollo 13 (1995),Action|Drama|Thriller
+234,81,3,892334680,60,M,retired,"Hudsucker Proxy, The (1994)",Comedy|Romance
+29,245,3,882820803,41,M,programmer,"Devil's Own, The (1997)",Action|Drama|Thriller|War
+236,57,5,890116575,44,F,writer,Priest (1994),Drama
+158,729,3,880133116,50,M,educator,Nell (1994),Drama
+156,661,4,888185947,25,M,educator,High Noon (1952),Western
+232,52,5,888550130,45,M,scientist,"Madness of King George, The (1994)",Drama
+168,866,5,884287927,48,M,other,Michael (1996),Comedy|Romance
+37,288,4,880915258,23,M,student,Scream (1996),Horror|Thriller
+141,245,3,884584426,49,M,programmer,"Devil's Own, The (1997)",Action|Drama|Thriller|War
+235,230,4,889655162,37,M,educator,Star Trek IV: The Voyage Home (1986),Action|Adventure|Sci-Fi
+102,70,3,888803537,38,M,programmer,Four Weddings and a Funeral (1994),Comedy|Romance
+77,172,3,884752562,30,M,technician,"Empire Strikes Back, The (1980)",Action|Adventure|Drama|Romance|Sci-Fi|War
+90,506,5,891383319,60,M,educator,Rebel Without a Cause (1955),Drama
+186,566,5,879023663,39,F,executive,Clear and Present Danger (1994),Action|Adventure|Thriller
+44,660,5,878347915,26,M,technician,Fried Green Tomatoes (1991),Drama
+118,774,5,875385198,21,M,administrator,"Prophecy, The (1995)",Horror
+7,661,5,891351624,57,M,administrator,High Noon (1952),Western
+49,1003,2,888068651,23,F,student,That Darn Cat! (1997),Children's|Comedy|Mystery
+62,68,1,879374969,27,F,administrator,"Crow, The (1994)",Action|Romance|Thriller
+42,1028,4,881106072,30,M,administrator,Grumpier Old Men (1995),Comedy|Romance
+178,433,4,882827834,26,M,other,Heathers (1989),Comedy
+85,51,2,879454782,51,M,educator,Legends of the Fall (1994),Drama|Romance|War|Western
+77,474,5,884732407,30,M,technician,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),Sci-Fi|War
+58,1099,2,892243079,27,M,programmer,"Red Firecracker, Green Firecracker (1994)",Drama
+56,1047,4,892911290,25,M,librarian,Multiplicity (1996),Comedy
+197,688,1,891409564,55,M,technician,Leave It to Beaver (1997),Comedy
+286,99,4,878141681,27,M,student,Snow White and the Seven Dwarfs (1937),Animation|Children's|Musical
+90,258,3,891382121,60,M,educator,Contact (1997),Drama|Sci-Fi
+181,1288,1,878962349,26,M,executive,Denise Calls Up (1995),Comedy
+295,190,4,879517062,31,M,educator,Henry V (1989),Drama|War
+224,69,4,888082495,31,F,educator,Forrest Gump (1994),Comedy|Romance|War
+272,317,4,879454977,33,M,scientist,In the Name of the Father (1993),Drama
+221,1010,3,875246662,19,M,student,Basquiat (1996),Drama
+66,877,1,883601089,23,M,student,Excess Baggage (1997),Adventure|Romance
+207,318,5,877124871,39,M,marketing,Schindler's List (1993),Drama|War
+234,487,3,892079237,60,M,retired,Roman Holiday (1953),Comedy|Romance
+7,648,5,891351653,57,M,administrator,"Quiet Man, The (1952)",Comedy|Romance
+87,82,5,879875774,47,M,administrator,Jurassic Park (1993),Action|Adventure|Sci-Fi
+195,1052,1,877835102,42,M,scientist,Dracula: Dead and Loving It (1995),Comedy|Horror
+44,449,5,883613334,26,M,technician,Star Trek: The Motion Picture (1979),Action|Adventure|Sci-Fi
+306,287,4,876504442,45,M,other,Marvin's Room (1996),Drama
+194,172,3,879521474,38,M,administrator,"Empire Strikes Back, The (1980)",Action|Adventure|Drama|Romance|Sci-Fi|War
+94,62,3,891722933,26,M,student,Stargate (1994),Action|Adventure|Sci-Fi
+167,659,4,892738277,37,M,other,Arsenic and Old Lace (1944),Comedy|Mystery|Thriller
+108,100,4,879879720,44,M,educator,Fargo (1996),Crime|Drama|Thriller
+230,304,5,880484286,28,F,student,Fly Away Home (1996),Adventure|Children's
+181,927,1,878962675,26,M,executive,"Flower of My Secret, The (Flor de mi secreto, La) (1995)",Drama
+54,302,4,880928519,22,M,executive,L.A. Confidential (1997),Crime|Film-Noir|Mystery|Thriller
+90,22,4,891384357,60,M,educator,Braveheart (1995),Action|Drama|War
+181,696,2,878962997,26,M,executive,City Hall (1996),Drama|Thriller
+286,357,4,877531537,27,M,student,One Flew Over the Cuckoo's Nest (1975),Drama
+14,269,4,892242403,45,M,scientist,"Full Monty, The (1997)",Comedy
+311,179,2,884365357,32,M,technician,"Clockwork Orange, A (1971)",Sci-Fi
+92,121,5,875640679,32,M,entertainment,Independence Day (ID4) (1996),Action|Sci-Fi|War
+21,440,1,874951798,26,M,writer,Amityville II: The Possession (1982),Horror
+244,550,1,880602264,28,M,technician,Die Hard: With a Vengeance (1995),Action|Thriller
+181,405,4,878962919,26,M,executive,Mission: Impossible (1996),Action|Adventure|Mystery
+65,806,4,879216529,51,F,educator,Menace II Society (1993),Action|Crime|Drama
+37,540,2,880916070,23,M,student,Money Train (1995),Action
+44,443,5,878348289,26,M,technician,"Birds, The (1963)",Horror
+244,183,4,880606043,28,M,technician,Alien (1979),Action|Horror|Sci-Fi|Thriller
+1,265,4,878542441,24,M,technician,"Hunt for Red October, The (1990)",Action|Thriller
+270,25,5,876954456,18,F,student,"Birdcage, The (1996)",Comedy
+299,387,2,889502756,29,M,doctor,"Age of Innocence, The (1993)",Drama
+94,572,3,891723883,26,M,student,Blown Away (1994),Action|Thriller
+286,746,4,877533058,27,M,student,Real Genius (1985),Comedy
+239,272,5,889181247,39,M,artist,Good Will Hunting (1997),Drama
+216,55,5,880245145,22,M,engineer,"Professional, The (1994)",Crime|Drama|Romance|Thriller
+254,121,3,886472369,44,M,educator,Independence Day (ID4) (1996),Action|Sci-Fi|War
+62,665,2,879376483,27,F,administrator,Alien 3 (1992),Action|Horror|Sci-Fi|Thriller
+178,385,4,882826982,26,M,other,True Lies (1994),Action|Adventure|Comedy|Romance
+194,23,4,879522819,38,M,administrator,Taxi Driver (1976),Drama|Thriller
+268,955,3,875745160,24,M,engineer,Before Sunrise (1995),Drama|Romance
+188,143,5,875072674,42,M,student,"Sound of Music, The (1965)",Musical
+276,294,4,874786366,21,M,student,Liar Liar (1997),Comedy
+158,1098,4,880135069,50,M,educator,Flirting With Disaster (1996),Comedy
+207,845,3,881681663,39,M,marketing,That Thing You Do! (1996),Comedy
+161,48,1,891170745,50,M,lawyer,Hoop Dreams (1994),Documentary
+305,654,4,886323937,23,M,programmer,Chinatown (1974),Film-Noir|Mystery|Thriller
+47,324,3,879439078,53,M,marketing,Lost Highway (1997),Mystery
+64,736,4,889739212,32,M,educator,Shadowlands (1993),Drama|Romance
+191,751,3,891560753,33,M,administrator,Tomorrow Never Dies (1997),Action|Romance|Thriller
+7,378,5,891353011,57,M,administrator,Miracle on 34th Street (1994),Drama
+59,92,5,888204997,49,M,educator,True Romance (1993),Action|Crime|Romance
+69,268,5,882027109,24,M,engineer,Chasing Amy (1997),Drama|Romance
+10,461,3,877888944,53,M,lawyer,Smoke (1995),Drama
+21,129,4,874951382,26,M,writer,Bound (1996),Crime|Drama|Romance|Thriller
+58,9,4,884304328,27,M,programmer,Dead Man Walking (1995),Drama
+194,152,3,879549996,38,M,administrator,Sleeper (1973),Comedy|Sci-Fi
+7,200,5,891353543,57,M,administrator,"Shining, The (1980)",Horror
+113,126,5,875076827,47,M,executive,"Spitfire Grill, The (1996)",Drama
+173,328,5,877557028,56,M,other,Conspiracy Theory (1997),Action|Mystery|Romance|Thriller
+95,233,4,879196354,31,M,administrator,Under Siege (1992),Action
+16,194,5,877720733,21,M,entertainment,"Sting, The (1973)",Comedy|Crime
+59,323,4,888206809,49,M,educator,Dante's Peak (1997),Action|Thriller
+311,654,3,884365075,32,M,technician,Chinatown (1974),Film-Noir|Mystery|Thriller
+292,589,4,881105516,35,F,programmer,"Wild Bunch, The (1969)",Western
+43,203,4,883955224,29,F,librarian,Unforgiven (1992),Western
+79,50,4,891271545,39,F,administrator,Star Wars (1977),Action|Adventure|Romance|Sci-Fi|War
+235,70,5,889655619,37,M,educator,Four Weddings and a Funeral (1994),Comedy|Romance
+125,190,5,892836309,30,M,lawyer,Henry V (1989),Drama|War
+284,322,3,885329671,40,M,executive,Murder at 1600 (1997),Mystery|Thriller
+303,161,5,879468547,19,M,student,Top Gun (1986),Action|Romance
+254,378,3,886474396,44,M,educator,Miracle on 34th Street (1994),Drama
+255,1034,1,883217030,23,M,entertainment,"Quest, The (1996)",Action|Adventure
+104,301,2,888442275,27,M,student,In & Out (1997),Comedy
+90,923,5,891383912,60,M,educator,Raise the Red Lantern (1991),Drama
+6,463,4,883601713,42,M,executive,"Secret of Roan Inish, The (1994)",Adventure
+279,122,1,875297433,33,M,programmer,"Cable Guy, The (1996)",Comedy
+286,298,4,875807004,27,M,student,Face/Off (1997),Action|Sci-Fi|Thriller
+222,448,3,878183565,29,M,programmer,"Omen, The (1976)",Horror
+297,57,5,875239383,29,F,educator,Priest (1994),Drama
+42,625,3,881108873,30,M,administrator,"Sword in the Stone, The (1963)",Animation|Children's
+130,1217,4,875801778,20,M,none,Assassins (1995),Thriller
+254,357,3,886472466,44,M,educator,One Flew Over the Cuckoo's Nest (1975),Drama
+109,475,1,880563641,29,M,other,Trainspotting (1996),Drama
+230,1444,2,880485726,28,F,student,That Darn Cat! (1965),Children's|Comedy|Mystery
+244,310,3,880601905,28,M,technician,"Rainmaker, The (1997)",Drama
+6,301,2,883600406,42,M,executive,In & Out (1997),Comedy
+36,748,4,882157285,19,F,student,"Saint, The (1997)",Action|Romance|Thriller
+256,443,3,882164727,35,F,none,"Birds, The (1963)",Horror
+102,515,1,888801316,38,M,programmer,"Boot, Das (1981)",Action|Drama|War
+104,285,4,888465201,27,M,student,Secrets & Lies (1996),Drama
+21,447,5,874951695,26,M,writer,Carrie (1976),Horror
+111,301,4,891680028,57,M,engineer,In & Out (1997),Comedy
+18,408,5,880129628,35,F,other,"Close Shave, A (1995)",Animation|Comedy|Thriller
+25,222,4,885852817,39,M,engineer,Star Trek: First Contact (1996),Action|Adventure|Sci-Fi
+110,944,3,886989501,19,M,student,Renaissance Man (1994),Comedy|Drama|War
+270,98,5,876955868,18,F,student,"Silence of the Lambs, The (1991)",Drama|Thriller
+68,237,5,876974133,19,M,student,Jerry Maguire (1996),Drama|Romance
+83,215,4,880307940,40,M,other,Field of Dreams (1989),Drama
+6,258,2,883268278,42,M,executive,Contact (1997),Drama|Sci-Fi
+89,216,5,879459859,43,F,administrator,When Harry Met Sally... (1989),Comedy|Romance
+128,317,4,879968029,24,F,marketing,In the Name of the Father (1993),Drama
+305,512,4,886323525,23,M,programmer,Wings of Desire (1987),Comedy|Drama|Romance
+184,412,2,889912691,37,M,librarian,"Very Brady Sequel, A (1996)",Comedy
+286,175,5,877532470,27,M,student,Brazil (1985),Sci-Fi
+279,1428,3,888465209,33,M,programmer,SubUrbia (1997),Comedy
+256,86,5,882165103,35,F,none,"Remains of the Day, The (1993)",Drama
+221,48,5,875245462,19,M,student,Hoop Dreams (1994),Documentary
+140,332,3,879013617,30,F,student,Kiss the Girls (1997),Crime|Drama|Thriller
+190,977,2,891042938,30,M,administrator,"Substitute, The (1996)",Action
+11,227,3,891905896,39,F,other,Star Trek VI: The Undiscovered Country (1991),Action|Adventure|Sci-Fi
+201,203,5,884114471,27,M,writer,Unforgiven (1992),Western
+150,181,5,878746685,20,F,artist,Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+126,245,3,887854726,28,F,lawyer,"Devil's Own, The (1997)",Action|Drama|Thriller|War
+20,208,2,879669401,42,F,homemaker,Young Frankenstein (1974),Comedy|Horror
+144,742,4,888104122,53,M,programmer,Ransom (1996),Drama|Thriller
+181,930,1,878963275,26,M,executive,Chain Reaction (1996),Action|Adventure|Thriller
+109,566,4,880578814,29,M,other,Clear and Present Danger (1994),Action|Adventure|Thriller
+85,1065,3,879455021,51,M,educator,Koyaanisqatsi (1983),Documentary|War
+213,133,3,878955973,33,M,executive,Gone with the Wind (1939),Drama|Romance|War
+222,379,1,878184290,29,M,programmer,Tales From the Crypt Presents: Demon Knight (1995),Horror
+223,11,3,891550649,19,F,student,Seven (Se7en) (1995),Crime|Thriller
+215,421,4,891435704,35,M,programmer,William Shakespeare's Romeo and Juliet (1996),Drama|Romance
+218,208,3,877488366,37,M,administrator,Young Frankenstein (1974),Comedy|Horror
+174,937,5,886432989,30,F,administrator,"Thousand Acres, A (1997)",Drama
+275,186,3,880314383,38,M,engineer,"Blues Brothers, The (1980)",Action|Comedy|Musical
+68,742,1,876974198,19,M,student,Ransom (1996),Drama|Thriller
+268,583,4,876513830,24,M,engineer,Romeo Is Bleeding (1993),Crime|Thriller
+160,462,4,876858346,27,M,programmer,Like Water For Chocolate (Como agua para chocolate) (1992),Drama|Romance
+195,273,4,878019342,42,M,scientist,Heat (1995),Action|Crime|Thriller
+224,178,4,888082468,31,F,educator,12 Angry Men (1957),Drama
+5,110,1,875636493,33,F,other,Operation Dumbo Drop (1995),Action|Adventure|Comedy|War
+99,1016,5,885678724,20,M,student,Con Air (1997),Action|Adventure|Thriller
+2,251,5,888552084,53,F,other,Shall We Dance? (1996),Comedy
+292,9,4,881104148,35,F,programmer,Dead Man Walking (1995),Drama
+72,568,4,880037203,48,F,administrator,Speed (1994),Action|Romance|Thriller
+85,228,3,882813248,51,M,educator,Star Trek: The Wrath of Khan (1982),Action|Adventure|Sci-Fi
+83,281,5,880307072,40,M,other,"River Wild, The (1994)",Action|Thriller
+92,831,2,886443708,32,M,entertainment,Escape from L.A. (1996),Action|Adventure|Sci-Fi|Thriller
+7,543,3,891351772,57,M,administrator,"Misérables, Les (1995)",Drama|Musical
+87,401,2,879876813,47,M,administrator,"Brady Bunch Movie, The (1995)",Comedy
+287,926,4,875334340,21,M,salesman,Down Periscope (1996),Comedy
+1,155,2,878542201,24,M,technician,Dirty Dancing (1987),Musical|Romance
+234,632,2,892079538,60,M,retired,Sophie's Choice (1982),Drama
+222,53,5,878184113,29,M,programmer,Natural Born Killers (1994),Action|Thriller
+24,64,5,875322758,21,F,artist,"Shawshank Redemption, The (1994)",Drama
+7,554,3,891354639,57,M,administrator,Waterworld (1995),Action|Adventure
+82,56,3,878769410,50,M,programmer,Pulp Fiction (1994),Crime|Drama
+161,318,3,891170824,50,M,lawyer,Schindler's List (1993),Drama|War
+196,393,4,881251863,49,M,writer,Mrs. Doubtfire (1993),Comedy
+56,91,4,892683275,25,M,librarian,"Nightmare Before Christmas, The (1993)",Children's|Comedy|Musical
+82,477,3,876311344,50,M,programmer,Matilda (1996),Children's|Comedy
+7,472,2,891353357,57,M,administrator,Dragonheart (1996),Action|Adventure|Fantasy
+256,761,4,882164644,35,F,none,Nick of Time (1995),Action|Thriller
+226,56,4,883889102,28,M,student,Pulp Fiction (1994),Crime|Drama
+279,741,5,875296891,33,M,programmer,"Last Supper, The (1995)",Drama|Thriller
+308,1286,3,887738151,60,M,retired,Shall We Dance? (1937),Comedy|Musical|Romance
+16,8,5,877722736,21,M,entertainment,Babe (1995),Children's|Comedy|Drama
+180,202,3,877128388,22,F,administrator,Groundhog Day (1993),Comedy|Romance
+203,93,4,880434940,25,F,student,Welcome to the Dollhouse (1995),Comedy|Drama
+145,56,5,875271896,31,M,entertainment,Pulp Fiction (1994),Crime|Drama
+288,305,4,886372527,34,M,marketing,"Ice Storm, The (1997)",Drama
+84,742,3,883450643,32,M,executive,Ransom (1996),Drama|Thriller
+44,644,3,878347818,26,M,technician,"Thin Blue Line, The (1988)",Documentary
+17,13,3,885272654,30,M,programmer,Mighty Aphrodite (1995),Comedy
+313,117,4,891015319,41,M,marketing,"Rock, The (1996)",Action|Adventure|Thriller
+148,1,4,877019411,33,M,engineer,Toy Story (1995),Animation|Children's|Comedy
+197,347,4,891409070,55,M,technician,Wag the Dog (1997),Comedy|Drama
+21,164,5,874951695,26,M,writer,"Abyss, The (1989)",Action|Adventure|Sci-Fi|Thriller
+279,982,3,875298314,33,M,programmer,Maximum Risk (1996),Action|Adventure|Thriller
+239,491,5,889181015,39,M,artist,"Adventures of Robin Hood, The (1938)",Action|Adventure
+185,287,5,883526288,53,F,librarian,Marvin's Room (1996),Drama
+297,89,4,875239125,29,F,educator,Blade Runner (1982),Film-Noir|Sci-Fi
+303,68,4,879467361,19,M,student,"Crow, The (1994)",Action|Romance|Thriller
+186,250,1,879023607,39,F,executive,"Fifth Element, The (1997)",Action|Sci-Fi
+73,206,3,888625754,24,M,student,Akira (1988),Adventure|Animation|Sci-Fi|Thriller
+104,756,2,888465739,27,M,student,Father of the Bride Part II (1995),Comedy
+94,216,3,885870665,26,M,student,When Harry Met Sally... (1989),Comedy|Romance
+239,194,5,889178833,39,M,artist,"Sting, The (1973)",Comedy|Crime
+197,511,5,891409839,55,M,technician,Lawrence of Arabia (1962),Adventure|War
+280,1,4,891700426,30,F,librarian,Toy Story (1995),Animation|Children's|Comedy
+1,117,3,874965739,24,M,technician,"Rock, The (1996)",Action|Adventure|Thriller
+224,583,1,888103729,31,F,educator,Romeo Is Bleeding (1993),Crime|Thriller
+303,397,1,879543831,19,M,student,Striking Distance (1993),Action
+60,162,4,883327734,50,M,healthcare,On Golden Pond (1981),Drama
+198,258,4,884204501,21,F,student,Contact (1997),Drama|Sci-Fi
+239,513,5,889178887,39,M,artist,"Third Man, The (1949)",Mystery|Thriller
+6,69,3,883601277,42,M,executive,Forrest Gump (1994),Comedy|Romance|War
+233,375,4,876374419,38,M,engineer,Showgirls (1995),Drama
+85,642,4,882995615,51,M,educator,"Grifters, The (1990)",Crime|Drama|Film-Noir
+110,38,3,886988574,19,M,student,"Net, The (1995)",Sci-Fi|Thriller
+184,522,3,889908462,37,M,librarian,Down by Law (1986),Comedy|Drama
+99,873,1,885678436,20,M,student,Picture Perfect (1997),Comedy|Romance
+13,418,2,882398763,47,M,educator,Cinderella (1950),Animation|Children's|Musical
+201,518,4,884112201,27,M,writer,Miller's Crossing (1990),Drama
+13,858,1,882397068,47,M,educator,Amityville: Dollhouse (1996),Horror
+214,131,3,891544465,26,F,librarian,Breakfast at Tiffany's (1961),Drama|Romance
+296,228,4,884197264,43,F,administrator,Star Trek: The Wrath of Khan (1982),Action|Adventure|Sci-Fi
+222,87,3,878182589,29,M,programmer,Searching for Bobby Fischer (1993),Drama
+279,725,4,875314144,33,M,programmer,Exit to Eden (1994),Comedy
+217,182,2,889070109,22,M,other,GoodFellas (1990),Crime|Drama
+85,433,3,879828720,51,M,educator,Heathers (1989),Comedy
+239,234,3,889178762,39,M,artist,Jaws (1975),Action|Horror
+13,72,4,882141727,47,M,educator,"Mask, The (1994)",Comedy|Crime|Fantasy
+194,77,3,879527421,38,M,administrator,"Firm, The (1993)",Drama|Thriller
+208,663,5,883108476,43,M,engineer,Being There (1979),Comedy
+109,178,3,880572950,29,M,other,12 Angry Men (1957),Drama
+230,172,4,880484523,28,F,student,"Empire Strikes Back, The (1980)",Action|Adventure|Drama|Romance|Sci-Fi|War
+59,485,2,888204466,49,M,educator,My Fair Lady (1964),Musical|Romance
